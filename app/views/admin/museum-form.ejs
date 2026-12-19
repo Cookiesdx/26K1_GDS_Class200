@@ -1,0 +1,52 @@
+<%- include('partials/shell-open') %>
+<div class="page-title"><div><h1><%= id ? 'Sửa bảo tàng' : 'Thêm bảo tàng' %></h1><p>Nhập hồ sơ, vị trí và thông tin dành cho khách tham quan.</p></div>
+  <a href="/admin/bao-tang">‹ Quay lại danh sách</a></div>
+<form id="form" novalidate>
+<div class="form-grid" id="form-root" data-id="<%= id || '' %>">
+  <div>
+    <div class="err" id="err" role="alert" hidden></div>
+    <section class="panel sec">
+      <div class="sec-h"><i>01</i><div><h2>Thông tin chung</h2><p>Tên và phân loại hiển thị trên trang công khai.</p></div></div>
+      <div class="stack">
+        <div class="cols">
+          <div class="f"><label for="f-name">Tên bảo tàng <span class="req">*</span></label><input id="f-name" type="text" maxlength="255" placeholder="Ví dụ: Bảo tàng Lịch sử Quốc gia" required></div>
+          <div class="f"><label for="f-type">Loại hình <span class="req">*</span></label><select id="f-type" required><option value="">Chọn loại hình</option></select></div>
+        </div>
+        <div class="f"><label for="f-note">Ghi chú / mô tả</label><textarea id="f-note" rows="3" placeholder="Giới thiệu ngắn, lưu ý khi tham quan (hiển thị trên trang chi tiết)"></textarea></div>
+      </div>
+    </section>
+    <section class="panel sec">
+      <div class="sec-h"><i>02</i><div><h2>Địa chỉ &amp; vị trí</h2><p>Toạ độ dùng để ghim bảo tàng lên bản đồ và tính khoảng cách bằng PostGIS.</p></div></div>
+      <div class="stack">
+        <div class="f"><label for="f-address">Địa chỉ</label><input id="f-address" type="text" placeholder="Số nhà, tên phố, phường, Hà Nội"></div>
+        <div class="cols">
+          <div class="f"><label for="f-lat">Vĩ độ <span class="req">*</span></label><input id="f-lat" type="text" inputmode="decimal" placeholder="21.0245" required></div>
+          <div class="f"><label for="f-lng">Kinh độ <span class="req">*</span></label><input id="f-lng" type="text" inputmode="decimal" placeholder="105.8412" required></div>
+        </div>
+        <div class="f"><span class="lbl">Chọn trên bản đồ</span><div id="pick-map" aria-label="Bản đồ chọn vị trí"></div><p class="hint">Bấm lên bản đồ hoặc kéo ghim để lấy toạ độ.</p></div>
+        <div class="f"><label for="f-website">Website</label><input id="f-website" type="url" placeholder="https://…"></div>
+      </div>
+    </section>
+    <section class="panel sec">
+      <div class="sec-h"><i>03</i><div><h2>Thông tin tham quan</h2><p>Giờ mở cửa, giá vé và tiện ích cho khách. Mỗi dòng một mục.</p></div></div>
+      <div class="stack">
+        <div class="f"><label for="f-opening_hours">Giờ mở cửa</label><textarea id="f-opening_hours" rows="3" placeholder="Thứ 3 – Chủ nhật (Sáng): 08:00 – 12:00&#10;Thứ 3 – Chủ nhật (Chiều): 13:30 – 17:00"></textarea><p class="hint">Mỗi dòng: <code>Ngày (Buổi): giờ mở – giờ đóng</code>. Ví dụ <code>Hằng ngày (Cả ngày): 08:00 – 17:00</code>.</p></div>
+        <div class="f"><label for="f-ticket_prices">Giá vé</label><textarea id="f-ticket_prices" rows="3" placeholder="Người lớn: 40.000 đ&#10;Học sinh: 10.000 đ&#10;Trẻ em dưới 6 tuổi: Miễn phí"></textarea><p class="hint">Mỗi dòng: <code>Loại vé: giá</code>. Bảo tàng miễn phí: <code>Tất cả: Miễn phí</code>.</p></div>
+        <div class="f"><label for="f-services">Dịch vụ &amp; tiện ích</label><textarea id="f-services" rows="4" placeholder="Gửi xe: Bãi gửi xe trong khuôn viên | Giá: 5.000 đ/xe máy&#10;Cà phê – ăn uống: Quán cà phê trong khuôn viên"></textarea><p class="hint">Mỗi dòng: <code>Nhóm: mô tả | Giá: …</code> (phần giá có thể bỏ trống).</p></div>
+        <div class="f"><label for="f-bus_route">Tuyến buýt</label><input id="f-bus_route" type="text" placeholder="09A; 14; 33; 45"><p class="hint">Các số tuyến cách nhau bằng dấu chấm phẩy.</p></div>
+      </div>
+    </section>
+    <div class="panel formbar"><span>Trường có dấu <b class="req">*</b> là bắt buộc.</span><div><button class="b ghost" type="button" id="cancel">Hủy</button><button class="b pri" type="submit" id="save">Lưu bảo tàng</button></div></div>
+  </div>
+  <aside class="aside">
+    <div class="panel"><div class="pv-img" id="pv-img"></div>
+      <div class="pv"><div class="pv-top"><span>Xem trước</span><span id="pv-type"></span></div><h3 id="pv-name">Tên bảo tàng sẽ hiển thị tại đây</h3>
+        <div class="kv"><span>Địa chỉ</span><b id="pv-addr">—</b></div><div class="kv"><span>Giờ mở cửa</span><b id="pv-hours">—</b></div><div class="kv"><span>Giá vé</span><b id="pv-ticket">—</b></div><div class="kv"><span>Hiện vật</span><b id="pv-ex">—</b></div></div></div>
+    <div class="panel check"><h3>Danh sách kiểm tra</h3><ul>
+      <li id="ck-name"><span class="dot"></span>Tên bảo tàng</li><li id="ck-addr"><span class="dot"></span>Địa chỉ và toạ độ</li><li id="ck-hours"><span class="dot"></span>Giờ mở cửa</li><li id="ck-ticket"><span class="dot"></span>Giá vé</li></ul></div>
+  </aside>
+</div>
+</form>
+<script src="/vendor/leaflet/leaflet.js"></script>
+<script src="/js/admin/museum-form.js"></script>
+<%- include('partials/shell-close') %>

@@ -1,0 +1,29 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<section class="wrap page-head">
+  <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> <span>›</span> <span>Bảo tàng</span></nav>
+  <h1 class="h1" style="font-size:clamp(28px,4vw,38px);margin-bottom:8px">Bảo tàng ở Hà Nội</h1>
+  <p class="lead" style="margin:0">Tìm điểm đến theo lịch sử, văn hoá hoặc vị trí gần bạn.</p>
+  <div class="toolbar">
+    <div class="search" style="flex:1 1 320px;margin:0" id="search-box">
+      <svg class="ico" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4"/></svg>
+      <input id="q" type="search" placeholder="Tên bảo tàng, địa chỉ…" aria-label="Tìm bảo tàng" autocomplete="off">
+      <button class="clear" id="q-clear" type="button" aria-label="Xoá từ khoá">×</button>
+    </div>
+    <label class="muted" style="font-size:13px">Sắp xếp
+      <select id="sort"><option value="name">Tên A–Z</option><option value="near">Gần Hồ Hoàn Kiếm / gần tôi</option></select>
+    </label>
+  </div>
+  <div class="chips" id="type-chips" role="group" aria-label="Lọc theo loại hình">
+    <button class="chip" type="button" data-type="all" aria-pressed="true">Tất cả</button>
+    <% types.forEach(t => { %><button class="chip" type="button" data-type="<%= t %>" aria-pressed="false"><%= t %></button><% }) %>
+  </div>
+  <div class="count-line"><span id="count">Đang tải…</span><span id="sort-note"></span></div>
+</section>
+<section class="wrap" style="margin-top:14px">
+  <div class="grid" id="grid"></div>
+  <details class="card sqlbox" style="margin-top:22px"><summary>Xem câu lệnh truy vấn</summary><pre class="sql" id="sql-text">—</pre></details>
+</section>
+<script src="/js/museums.js"></script>
+<%- include('partials/footer') %>
+</body></html>

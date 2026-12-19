@@ -1,0 +1,15 @@
+<%- include('partials/shell-open') %>
+<div class="page-title"><div><h1>Tổng quan</h1><p>Số liệu nhanh và những mục còn thiếu thông tin trong dữ liệu bảo tàng.</p></div>
+  <div class="actions"><a class="b" href="/admin/hien-vat/them">+ Thêm hiện vật</a><a class="b pri" href="/admin/bao-tang/them">+ Thêm bảo tàng</a></div></div>
+<div class="stats">
+  <div class="panel stat"><small>Bảo tàng</small><b id="s-m">–</b></div>
+  <div class="panel stat"><small>Hiện vật</small><b id="s-e">–</b></div>
+  <div class="panel stat"><small>Bảo tàng chưa có hiện vật</small><b id="s-ne">–</b></div>
+  <div class="panel stat"><small>Hiện vật chưa có ảnh</small><b id="s-ni">–</b></div>
+</div>
+<div class="two">
+  <section class="panel pad"><h2>Bảo tàng theo loại hình</h2><div id="by-type"></div></section>
+  <section class="panel pad"><h2>Cần bổ sung</h2><ul class="todo" id="todo"></ul></section>
+</div>
+<script src="/js/admin/dashboard.js"></script>
+<%- include('partials/shell-close') %>

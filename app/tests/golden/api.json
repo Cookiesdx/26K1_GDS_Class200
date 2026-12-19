@@ -1,0 +1,3162 @@
+{
+  "museums": {
+    "status": 200,
+    "body": {
+      "count": 17,
+      "items": [
+        {
+          "id": 4,
+          "name": "Bảo tàng Công an Hà Nội",
+          "type": "Quân sự",
+          "address": "67 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcahn.hanoi.gov.vn/vi",
+          "lat": 21.0242846,
+          "lng": 105.8458183,
+          "cover": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "159",
+            "E07",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 2,
+          "name": "Bảo tàng Công an nhân dân",
+          "type": "Quân sự",
+          "address": "2RFW+364, P. Trần Bình Trọng, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcongan.com.vn/",
+          "lat": 21.0226196,
+          "lng": 105.8455645,
+          "cover": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/3-2-e1742952377575.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "32",
+            "49",
+            "159",
+            "09A"
+          ],
+          "note": "Tạm dừng đón khách từ 15/6/2025 để chuyển địa điểm mới",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 8,
+          "name": "Bảo tàng Công binh",
+          "type": "Quân sự",
+          "address": " 290 đường Lạc Long Quân, phường Tây Hồ, Hà Nội",
+          "website": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-cong-binh/",
+          "lat": 21.0560731,
+          "lng": 105.8089806,
+          "cover": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:15, 13:00 – 16:15",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "33",
+            "55",
+            "13",
+            "25",
+            "90"
+          ],
+          "note": "Không tìm thấy website chính thức; link là bài du lịch",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 10,
+          "name": "Bảo tàng Dân tộc học Việt Nam",
+          "type": "Lịch sử",
+          "address": "Đ. Nguyễn Văn Huyên, Nghĩa Đô, Hà Nội 100000, Việt Nam",
+          "website": "https://www.vme.org.vn/",
+          "lat": 21.0402921,
+          "lng": 105.7987335,
+          "cover": "https://daknong.1cdn.vn/2025/11/07/lh3.googleusercontent.com-proxy-_ofr0kggooyb-bp5xtvc4ydckqtoypdfhsgwegusrvoixhmbpvrjphg3fbxquxw45evw1b5dttmiw54_kg3qlr4-cfkpx0hunrhhbvccbzvd58w.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:30",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "07",
+            "38",
+            "12",
+            "13"
+          ],
+          "note": "Đóng cửa thứ Hai và Tết Nguyên đán",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 12,
+          "name": "Bảo tàng Hà Nội",
+          "type": "Lịch sử",
+          "address": "Đường Phạm Hùng, Từ Liêm, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanghanoi.com.vn/",
+          "lat": 21.0098481,
+          "lng": 105.7863099,
+          "cover": "https://baotanghanoi.com.vn/wp-content/uploads/2025/01/nghedong.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "09:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "103B",
+            "60B",
+            "22B",
+            "21B",
+            "103A",
+            "87",
+            "60A",
+            "50",
+            "39",
+            "35A"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 14,
+          "name": "Bảo tàng Hồ Chí Minh",
+          "type": "Văn nghệ",
+          "address": "19 Ngọc Hà, Ba Đình, Hà Nội",
+          "website": "https://baotanghochiminh.vn/",
+          "lat": 21.0356114,
+          "lng": 105.8326636,
+          "cover": "https://baotanghochiminh.vn/pic/Customer/3_639255810916492443_HasThumb.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 14:00 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09",
+            "14",
+            "33",
+            "45"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 18,
+          "name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "type": "Quân sự",
+          "address": "Km6+500, CT03, Xuân Phương, Hà Nội, Việt Nam",
+          "website": "https://btlsqsvn.mod.gov.vn/",
+          "lat": 21.0105541,
+          "lng": 105.7542198,
+          "cover": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-6-15185027-edit-110918.jpg?w=768&q=85",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 16:30",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "E05",
+            "E09TC"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 1,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "type": "Lịch sử",
+          "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0254126,
+          "lng": 105.8589842,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "49",
+            "35A",
+            "51",
+            "13"
+          ],
+          "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 13,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 2)",
+          "type": "Lịch sử",
+          "address": "1 Tràng Tiền, Cửa Nam, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0247084,
+          "lng": 105.8597281,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "02",
+            "03A",
+            "11",
+            "24",
+            "31",
+            "34",
+            "35A",
+            "40",
+            "42",
+            "48",
+            "49",
+            "51",
+            "146",
+            "146CT",
+            "11CT",
+            "86CT",
+            "E07."
+          ],
+          "note": "Cơ sở 2 (216 Trần Quang Khải); dùng chung website và hiện vật với id 1",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 11,
+          "name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "type": "Quân sự",
+          "address": "108 Hoàng Quốc Việt, Nghĩa Đô, Hà Nội, Việt Nam",
+          "website": "https://vinpearl.com/vi/ghe-tham-bao-tang-luc-luong-tang-thiet-giap-chiem-nguong-bao-vat-quoc-gia",
+          "lat": 21.046703,
+          "lng": 105.794324,
+          "cover": "https://cdn.viettimes.vn/images/pZMzu19LymejPIzGaSDDcwql_owrEDK_1klbAGl1UiDr0ADrhb6AaFpRzPHH2MsE/4b_IPPM.jpg.avif",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:00, 14:00 – 16:00",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "28",
+            "33",
+            "144"
+          ],
+          "note": "Không tìm thấy website chính thức; link là bài du lịch",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 6,
+          "name": "Bảo tàng Mỹ thuật Việt Nam",
+          "type": "Văn nghệ",
+          "address": "66 P. Nguyễn Thái Học, Ba Đình, Hà Nội 10000, Việt Nam",
+          "website": "https://vnfam.vn/vi",
+          "lat": 21.0307738,
+          "lng": 105.8370987,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/nguyenthithutrang/2024_11_12/7_ywht.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "144",
+            "159",
+            "E07",
+            "34",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 3,
+          "name": "Bảo tàng Phụ nữ Việt Nam",
+          "type": "Lịch sử",
+          "address": "36 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangphunu.org.vn/",
+          "lat": 21.0233702,
+          "lng": 105.8515546,
+          "cover": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "08ACT",
+            "43",
+            "08A",
+            "159",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 15,
+          "name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "type": "Tự nhiên",
+          "address": "WRHW+RPX, QL1A, Thanh Trì, Hà Nội, Việt Nam",
+          "website": "https://vnfm.vn/",
+          "lat": 20.9296175,
+          "lng": 105.8468614,
+          "cover": "https://vnfm.vn/pic/Customer/jj_8976_HasThumb.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [],
+          "note": "Website ghi 2 giờ đóng cửa khác nhau (16:30 và 17:00)",
+          "summary": "Bảo tàng chủ đề tự nhiên, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 16,
+          "name": "Bảo tàng Thiên nhiên Việt Nam",
+          "type": "Tự nhiên",
+          "address": "Cổng số 2 Viện Hàn Lâm Khoa học và Công nghệ Việt Nam, 18 Hoàng Quốc Việt, Nghĩa Đô, Hà Nội 100000, Việt Nam",
+          "website": "https://www.vnmn.ac.vn/",
+          "lat": 21.0479631,
+          "lng": 105.8005922,
+          "cover": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOVwzLVXS3vY0LZwSF2A6_ab/13_XNQL.jpg.avif",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "144",
+            "33"
+          ],
+          "note": "Đóng cửa ngày lễ",
+          "summary": "Bảo tàng chủ đề tự nhiên, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 17,
+          "name": "Bảo tàng Tố Hữu",
+          "type": "Văn nghệ",
+          "address": "D9, Làng Quốc tế Thăng Long, Nghĩa Đô, Hà Nội, Việt Nam",
+          "website": "https://tohuu.org/",
+          "lat": 21.039851,
+          "lng": 105.7939169,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650806918831486edb4047668e3b2824c828feeecdd_oncx.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "09:00 – 17:00",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "97"
+          ],
+          "note": "Khách đoàn liên hệ trước",
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 7,
+          "name": "Bảo tàng Văn học Việt Nam",
+          "type": "Văn nghệ",
+          "address": "275 Đ. Âu Cơ, Tây Hồ, Hà Nội, Việt Nam",
+          "website": "https://baotangvanhoc.vn/",
+          "lat": 21.0709582,
+          "lng": 105.8245651,
+          "cover": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/z7991210563973_c4a4a4dee4c48a2e49d145fff6eb97b3-scaled.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "31",
+            "146",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 9,
+          "name": "Nhà tù Hỏa Lò",
+          "type": "Lịch sử",
+          "address": "1 P. Hoả Lò, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội, Việt Nam",
+          "website": "https://hoalo.vn/",
+          "lat": 21.0253077,
+          "lng": 105.8464684,
+          "cover": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "01",
+            "02",
+            "34",
+            "45",
+            "08BCT"
+          ],
+          "note": "Link gốc trỏ trang con /Home/QuyDinh, đã đổi về trang chủ",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        }
+      ],
+      "sql": "SELECT m.id, m.name, m.type, m.address, ... \n  FROM v_museums m\n  ORDER BY m.name"
+    }
+  },
+  "museum-1": {
+    "status": 200,
+    "body": {
+      "id": 1,
+      "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+      "type": "Lịch sử",
+      "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+      "website": "https://baotanglichsu.vn/vi",
+      "lat": 21.0254126,
+      "lng": 105.8589842,
+      "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+      "exhibitCount": 5,
+      "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+      "ticketSummary": "40.000 đ / người lớn",
+      "open": {
+        "known": true
+      },
+      "buses": [
+        "09A",
+        "49",
+        "35A",
+        "51",
+        "13"
+      ],
+      "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+      "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+      "hours": [
+        {
+          "dayLabel": "Thứ 3 – Chủ nhật",
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "session": "Sáng",
+          "open": "08:00",
+          "close": "12:00"
+        },
+        {
+          "dayLabel": "Thứ 3 – Chủ nhật",
+          "days": [
+            2,
+            3,
+            4,
+            5,
+            6,
+            0
+          ],
+          "session": "Chiều",
+          "open": "13:30",
+          "close": "17:00"
+        }
+      ],
+      "closedDays": "Thứ 2",
+      "tickets": [
+        {
+          "type": "Người lớn",
+          "price": "40.000 đ",
+          "note": ""
+        },
+        {
+          "type": "Sinh viên",
+          "price": "20.000 đ",
+          "note": ""
+        },
+        {
+          "type": "Học sinh",
+          "price": "10.000 đ",
+          "note": ""
+        },
+        {
+          "type": "Trẻ em dưới 6 tuổi",
+          "price": "Miễn phí",
+          "note": ""
+        },
+        {
+          "type": "Đối tượng ưu đãi, người cao tuổi",
+          "price": "20.000 đ",
+          "note": "Giảm 50%"
+        }
+      ],
+      "services": [
+        {
+          "category": "Thuyết minh viên",
+          "name": "Hướng dẫn tham quan",
+          "price": ""
+        },
+        {
+          "category": "Audio guide",
+          "name": "Ứng dụng Audio Guide trên điện thoại (ra mắt 10/2021)",
+          "price": "Miễn phí"
+        },
+        {
+          "category": "Chụp ảnh",
+          "name": "Phí chụp ảnh",
+          "price": "15.000 đ/máy"
+        },
+        {
+          "category": "Cửa hàng lưu niệm",
+          "name": "Quầy lưu niệm (ấn phẩm, quà kỷ niệm)",
+          "price": ""
+        },
+        {
+          "category": "Trẻ em – trải nghiệm",
+          "name": "Phòng Khám phá: hoạt động tương tác theo nội dung trưng bày",
+          "price": ""
+        },
+        {
+          "category": "Tiện ích",
+          "name": "Nhà vệ sinh, tủ gửi đồ, quầy thông tin, Wi-Fi",
+          "price": ""
+        },
+        {
+          "category": "Thư viện",
+          "name": "Thư viện ~20.000 đầu tài liệu, tư vấn khai thác tư liệu",
+          "price": ""
+        },
+        {
+          "category": "Cà phê – ăn uống",
+          "name": "Không có quán trong bảo tàng; website gợi ý Highlands Coffee, khu ẩm thực phố đi bộ gần đó",
+          "price": ""
+        }
+      ]
+    }
+  },
+  "nearby": {
+    "status": 200,
+    "body": {
+      "count": 7,
+      "items": [
+        {
+          "id": 3,
+          "name": "Bảo tàng Phụ nữ Việt Nam",
+          "type": "Lịch sử",
+          "address": "36 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangphunu.org.vn/",
+          "lat": 21.0233702,
+          "lng": 105.8515546,
+          "cover": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "08ACT",
+            "43",
+            "08A",
+            "159",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 573,
+          "bearing": 188.26765948051278
+        },
+        {
+          "id": 9,
+          "name": "Nhà tù Hỏa Lò",
+          "type": "Lịch sử",
+          "address": "1 P. Hoả Lò, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội, Việt Nam",
+          "website": "https://hoalo.vn/",
+          "lat": 21.0253077,
+          "lng": 105.8464684,
+          "cover": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "01",
+            "02",
+            "34",
+            "45",
+            "08BCT"
+          ],
+          "note": "Link gốc trỏ trang con /Home/QuyDinh, đã đổi về trang chủ",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 702,
+          "bearing": 241.3030823150586
+        },
+        {
+          "id": 1,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "type": "Lịch sử",
+          "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0254126,
+          "lng": 105.8589842,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "49",
+            "35A",
+            "51",
+            "13"
+          ],
+          "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 774,
+          "bearing": 114.79198923099675
+        },
+        {
+          "id": 4,
+          "name": "Bảo tàng Công an Hà Nội",
+          "type": "Quân sự",
+          "address": "67 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcahn.hanoi.gov.vn/vi",
+          "lat": 21.0242846,
+          "lng": 105.8458183,
+          "cover": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "159",
+            "E07",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 820,
+          "bearing": 236.96187328712284
+        },
+        {
+          "id": 13,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 2)",
+          "type": "Lịch sử",
+          "address": "1 Tràng Tiền, Cửa Nam, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0247084,
+          "lng": 105.8597281,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "02",
+            "03A",
+            "11",
+            "24",
+            "31",
+            "34",
+            "35A",
+            "40",
+            "42",
+            "48",
+            "49",
+            "51",
+            "146",
+            "146CT",
+            "11CT",
+            "86CT",
+            "E07."
+          ],
+          "note": "Cơ sở 2 (216 Trần Quang Khải); dùng chung website và hiện vật với id 1",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 879,
+          "bearing": 117.04158838212814
+        },
+        {
+          "id": 2,
+          "name": "Bảo tàng Công an nhân dân",
+          "type": "Quân sự",
+          "address": "2RFW+364, P. Trần Bình Trọng, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcongan.com.vn/",
+          "lat": 21.0226196,
+          "lng": 105.8455645,
+          "cover": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/3-2-e1742952377575.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "32",
+            "49",
+            "159",
+            "09A"
+          ],
+          "note": "Tạm dừng đón khách từ 15/6/2025 để chuyển địa điểm mới",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 956,
+          "bearing": 228.8775513860021
+        },
+        {
+          "id": 6,
+          "name": "Bảo tàng Mỹ thuật Việt Nam",
+          "type": "Văn nghệ",
+          "address": "66 P. Nguyễn Thái Học, Ba Đình, Hà Nội 10000, Việt Nam",
+          "website": "https://vnfam.vn/vi",
+          "lat": 21.0307738,
+          "lng": 105.8370987,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/nguyenthithutrang/2024_11_12/7_ywht.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "144",
+            "159",
+            "E07",
+            "34",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 1600,
+          "bearing": 278.5071909241403
+        }
+      ],
+      "area": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.871545402,
+              21.028402454
+            ],
+            [
+              105.871155124,
+              21.024879235
+            ],
+            [
+              105.87004031,
+              21.021495192
+            ],
+            [
+              105.868243844,
+              21.018380358
+            ],
+            [
+              105.865834789,
+              21.015654413
+            ],
+            [
+              105.862905731,
+              21.013422091
+            ],
+            [
+              105.859569221,
+              21.011769154
+            ],
+            [
+              105.855953447,
+              21.010759107
+            ],
+            [
+              105.852197319,
+              21.010430753
+            ],
+            [
+              105.84844513,
+              21.010796708
+            ],
+            [
+              105.844841025,
+              21.011842915
+            ],
+            [
+              105.841523467,
+              21.013529184
+            ],
+            [
+              105.838619921,
+              21.015790733
+            ],
+            [
+              105.836241961,
+              21.018540676
+            ],
+            [
+              105.834480982,
+              21.021673357
+            ],
+            [
+              105.83340469,
+              21.025068407
+            ],
+            [
+              105.833054489,
+              21.028595368
+            ],
+            [
+              105.833443888,
+              21.032118704
+            ],
+            [
+              105.834557973,
+              21.035503008
+            ],
+            [
+              105.836353972,
+              21.038618209
+            ],
+            [
+              105.838762892,
+              21.041344569
+            ],
+            [
+              105.841692168,
+              21.043577294
+            ],
+            [
+              105.845029216,
+              21.045230558
+            ],
+            [
+              105.848645766,
+              21.046240807
+            ],
+            [
+              105.85240279,
+              21.046569208
+            ],
+            [
+              105.856155859,
+              21.046203137
+            ],
+            [
+              105.859760692,
+              21.045156669
+            ],
+            [
+              105.863078717,
+              21.043470033
+            ],
+            [
+              105.865982398,
+              21.041208068
+            ],
+            [
+              105.86836014,
+              21.038457723
+            ],
+            [
+              105.870120581,
+              21.035324715
+            ],
+            [
+              105.871196097,
+              21.031929462
+            ],
+            [
+              105.871545402,
+              21.028402454
+            ]
+          ]
+        ]
+      },
+      "sql": "WITH me AS (SELECT ST_SetSRID(ST_MakePoint(105.8523, 21.0285), 4326) AS g)\n  SELECT m.id, m.name, m.type, m.address, ... ,\n  ST_Distance(m.geom::geography, me.g::geography) AS distance_m,\n  degrees(ST_Azimuth(me.g, m.geom)) AS bearing\n  FROM v_museums m, me\n  WHERE ST_DWithin(m.geom::geography, me.g::geography, 2000)\n  ORDER BY distance_m"
+    }
+  },
+  "nearest": {
+    "status": 200,
+    "body": {
+      "count": 3,
+      "items": [
+        {
+          "id": 3,
+          "name": "Bảo tàng Phụ nữ Việt Nam",
+          "type": "Lịch sử",
+          "address": "36 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangphunu.org.vn/",
+          "lat": 21.0233702,
+          "lng": 105.8515546,
+          "cover": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "08ACT",
+            "43",
+            "08A",
+            "159",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 573,
+          "bearing": 188.26765948051278,
+          "line": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                105.8523,
+                21.0285
+              ],
+              [
+                105.8515546,
+                21.0233702
+              ]
+            ]
+          }
+        },
+        {
+          "id": 9,
+          "name": "Nhà tù Hỏa Lò",
+          "type": "Lịch sử",
+          "address": "1 P. Hoả Lò, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội, Việt Nam",
+          "website": "https://hoalo.vn/",
+          "lat": 21.0253077,
+          "lng": 105.8464684,
+          "cover": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "01",
+            "02",
+            "34",
+            "45",
+            "08BCT"
+          ],
+          "note": "Link gốc trỏ trang con /Home/QuyDinh, đã đổi về trang chủ",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 702,
+          "bearing": 241.3030823150586,
+          "line": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                105.8523,
+                21.0285
+              ],
+              [
+                105.8464684,
+                21.0253077
+              ]
+            ]
+          }
+        },
+        {
+          "id": 1,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "type": "Lịch sử",
+          "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0254126,
+          "lng": 105.8589842,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "49",
+            "35A",
+            "51",
+            "13"
+          ],
+          "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu.",
+          "distanceM": 774,
+          "bearing": 114.79198923099675,
+          "line": {
+            "type": "LineString",
+            "coordinates": [
+              [
+                105.8523,
+                21.0285
+              ],
+              [
+                105.8589842,
+                21.0254126
+              ]
+            ]
+          }
+        }
+      ],
+      "sql": "WITH me AS (SELECT ST_SetSRID(ST_MakePoint(105.8523, 21.0285), 4326) AS g),\n  cand AS (\n  SELECT m.* FROM v_museums m, me\n  ORDER BY m.geom <-> me.g\n  LIMIT (3::int * 3)\n  )\n  SELECT m.id, m.name, m.type, m.address, ... ,\n  ST_Distance(m.geom::geography, me.g::geography) AS distance_m,\n  degrees(ST_Azimuth(me.g, m.geom)) AS bearing,\n  ST_AsGeoJSON(ST_MakeLine(me.g, m.geom)) AS line\n  FROM cand m, me\n  ORDER BY distance_m\n  LIMIT 3"
+    }
+  },
+  "within": {
+    "status": 200,
+    "body": {
+      "count": 10,
+      "items": [
+        {
+          "id": 4,
+          "name": "Bảo tàng Công an Hà Nội",
+          "type": "Quân sự",
+          "address": "67 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcahn.hanoi.gov.vn/vi",
+          "lat": 21.0242846,
+          "lng": 105.8458183,
+          "cover": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "159",
+            "E07",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 2,
+          "name": "Bảo tàng Công an nhân dân",
+          "type": "Quân sự",
+          "address": "2RFW+364, P. Trần Bình Trọng, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcongan.com.vn/",
+          "lat": 21.0226196,
+          "lng": 105.8455645,
+          "cover": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/3-2-e1742952377575.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "32",
+            "49",
+            "159",
+            "09A"
+          ],
+          "note": "Tạm dừng đón khách từ 15/6/2025 để chuyển địa điểm mới",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 8,
+          "name": "Bảo tàng Công binh",
+          "type": "Quân sự",
+          "address": " 290 đường Lạc Long Quân, phường Tây Hồ, Hà Nội",
+          "website": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-cong-binh/",
+          "lat": 21.0560731,
+          "lng": 105.8089806,
+          "cover": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:15, 13:00 – 16:15",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "33",
+            "55",
+            "13",
+            "25",
+            "90"
+          ],
+          "note": "Không tìm thấy website chính thức; link là bài du lịch",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 14,
+          "name": "Bảo tàng Hồ Chí Minh",
+          "type": "Văn nghệ",
+          "address": "19 Ngọc Hà, Ba Đình, Hà Nội",
+          "website": "https://baotanghochiminh.vn/",
+          "lat": 21.0356114,
+          "lng": 105.8326636,
+          "cover": "https://baotanghochiminh.vn/pic/Customer/3_639255810916492443_HasThumb.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 14:00 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09",
+            "14",
+            "33",
+            "45"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 1,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "type": "Lịch sử",
+          "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0254126,
+          "lng": 105.8589842,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "49",
+            "35A",
+            "51",
+            "13"
+          ],
+          "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 13,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 2)",
+          "type": "Lịch sử",
+          "address": "1 Tràng Tiền, Cửa Nam, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0247084,
+          "lng": 105.8597281,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "02",
+            "03A",
+            "11",
+            "24",
+            "31",
+            "34",
+            "35A",
+            "40",
+            "42",
+            "48",
+            "49",
+            "51",
+            "146",
+            "146CT",
+            "11CT",
+            "86CT",
+            "E07."
+          ],
+          "note": "Cơ sở 2 (216 Trần Quang Khải); dùng chung website và hiện vật với id 1",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 6,
+          "name": "Bảo tàng Mỹ thuật Việt Nam",
+          "type": "Văn nghệ",
+          "address": "66 P. Nguyễn Thái Học, Ba Đình, Hà Nội 10000, Việt Nam",
+          "website": "https://vnfam.vn/vi",
+          "lat": 21.0307738,
+          "lng": 105.8370987,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/nguyenthithutrang/2024_11_12/7_ywht.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "144",
+            "159",
+            "E07",
+            "34",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 3,
+          "name": "Bảo tàng Phụ nữ Việt Nam",
+          "type": "Lịch sử",
+          "address": "36 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangphunu.org.vn/",
+          "lat": 21.0233702,
+          "lng": 105.8515546,
+          "cover": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "08ACT",
+            "43",
+            "08A",
+            "159",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 16,
+          "name": "Bảo tàng Thiên nhiên Việt Nam",
+          "type": "Tự nhiên",
+          "address": "Cổng số 2 Viện Hàn Lâm Khoa học và Công nghệ Việt Nam, 18 Hoàng Quốc Việt, Nghĩa Đô, Hà Nội 100000, Việt Nam",
+          "website": "https://www.vnmn.ac.vn/",
+          "lat": 21.0479631,
+          "lng": 105.8005922,
+          "cover": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOVwzLVXS3vY0LZwSF2A6_ab/13_XNQL.jpg.avif",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "144",
+            "33"
+          ],
+          "note": "Đóng cửa ngày lễ",
+          "summary": "Bảo tàng chủ đề tự nhiên, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 9,
+          "name": "Nhà tù Hỏa Lò",
+          "type": "Lịch sử",
+          "address": "1 P. Hoả Lò, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội, Việt Nam",
+          "website": "https://hoalo.vn/",
+          "lat": 21.0253077,
+          "lng": 105.8464684,
+          "cover": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "01",
+            "02",
+            "34",
+            "45",
+            "08BCT"
+          ],
+          "note": "Link gốc trỏ trang con /Home/QuyDinh, đã đổi về trang chủ",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        }
+      ],
+      "areaKm2": 92.07830035395432,
+      "perimeterKm": 38.506069593694164,
+      "centroid": {
+        "type": "Point",
+        "coordinates": [
+          105.83874532,
+          21.03161245
+        ]
+      },
+      "hull": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8455645,
+              21.0226196
+            ],
+            [
+              105.8005922,
+              21.0479631
+            ],
+            [
+              105.8089806,
+              21.0560731
+            ],
+            [
+              105.8589842,
+              21.0254126
+            ],
+            [
+              105.8597281,
+              21.0247084
+            ],
+            [
+              105.8515546,
+              21.0233702
+            ],
+            [
+              105.8455645,
+              21.0226196
+            ]
+          ]
+        ]
+      },
+      "sql": "WITH poly AS (SELECT ST_MakeValid(ST_SetSRID(ST_GeomFromGeoJSON('{\"type\":\"Polygon\",\"coordinates\":[[[105.8,20.98],[105.9,20.98],[105.9,21.06],[…'), 4326)) AS g)\n  SELECT m.id, m.name, m.type, m.address, ... \n  FROM v_museums m, poly\n  WHERE ST_Within(m.geom, poly.g)\n  ORDER BY m.name"
+    }
+  },
+  "bbox": {
+    "status": 200,
+    "body": {
+      "count": 16,
+      "items": [
+        {
+          "id": 4,
+          "name": "Bảo tàng Công an Hà Nội",
+          "type": "Quân sự",
+          "address": "67 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcahn.hanoi.gov.vn/vi",
+          "lat": 21.0242846,
+          "lng": 105.8458183,
+          "cover": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "159",
+            "E07",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 2,
+          "name": "Bảo tàng Công an nhân dân",
+          "type": "Quân sự",
+          "address": "2RFW+364, P. Trần Bình Trọng, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangcongan.com.vn/",
+          "lat": 21.0226196,
+          "lng": 105.8455645,
+          "cover": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/3-2-e1742952377575.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "32",
+            "49",
+            "159",
+            "09A"
+          ],
+          "note": "Tạm dừng đón khách từ 15/6/2025 để chuyển địa điểm mới",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 8,
+          "name": "Bảo tàng Công binh",
+          "type": "Quân sự",
+          "address": " 290 đường Lạc Long Quân, phường Tây Hồ, Hà Nội",
+          "website": "https://vinwonders.com/vi/wonderpedia/news/bao-tang-cong-binh/",
+          "lat": 21.0560731,
+          "lng": 105.8089806,
+          "cover": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:15, 13:00 – 16:15",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "33",
+            "55",
+            "13",
+            "25",
+            "90"
+          ],
+          "note": "Không tìm thấy website chính thức; link là bài du lịch",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 10,
+          "name": "Bảo tàng Dân tộc học Việt Nam",
+          "type": "Lịch sử",
+          "address": "Đ. Nguyễn Văn Huyên, Nghĩa Đô, Hà Nội 100000, Việt Nam",
+          "website": "https://www.vme.org.vn/",
+          "lat": 21.0402921,
+          "lng": 105.7987335,
+          "cover": "https://daknong.1cdn.vn/2025/11/07/lh3.googleusercontent.com-proxy-_ofr0kggooyb-bp5xtvc4ydckqtoypdfhsgwegusrvoixhmbpvrjphg3fbxquxw45evw1b5dttmiw54_kg3qlr4-cfkpx0hunrhhbvccbzvd58w.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:30",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "07",
+            "38",
+            "12",
+            "13"
+          ],
+          "note": "Đóng cửa thứ Hai và Tết Nguyên đán",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 12,
+          "name": "Bảo tàng Hà Nội",
+          "type": "Lịch sử",
+          "address": "Đường Phạm Hùng, Từ Liêm, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanghanoi.com.vn/",
+          "lat": 21.0098481,
+          "lng": 105.7863099,
+          "cover": "https://baotanghanoi.com.vn/wp-content/uploads/2025/01/nghedong.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "09:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "103B",
+            "60B",
+            "22B",
+            "21B",
+            "103A",
+            "87",
+            "60A",
+            "50",
+            "39",
+            "35A"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 14,
+          "name": "Bảo tàng Hồ Chí Minh",
+          "type": "Văn nghệ",
+          "address": "19 Ngọc Hà, Ba Đình, Hà Nội",
+          "website": "https://baotanghochiminh.vn/",
+          "lat": 21.0356114,
+          "lng": 105.8326636,
+          "cover": "https://baotanghochiminh.vn/pic/Customer/3_639255810916492443_HasThumb.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 14:00 – 16:30",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09",
+            "14",
+            "33",
+            "45"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 18,
+          "name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "type": "Quân sự",
+          "address": "Km6+500, CT03, Xuân Phương, Hà Nội, Việt Nam",
+          "website": "https://btlsqsvn.mod.gov.vn/",
+          "lat": 21.0105541,
+          "lng": 105.7542198,
+          "cover": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-6-15185027-edit-110918.jpg?w=768&q=85",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 16:30",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "E05",
+            "E09TC"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 1,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "type": "Lịch sử",
+          "address": "216 Trần Quang Khải, Hoàn Kiếm, Hà Nội",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0254126,
+          "lng": 105.8589842,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "49",
+            "35A",
+            "51",
+            "13"
+          ],
+          "note": "Số 1 Tràng Tiền; vé dùng chung 2 cơ sở",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 13,
+          "name": "Bảo tàng Lịch sử Quốc gia (cơ sở 2)",
+          "type": "Lịch sử",
+          "address": "1 Tràng Tiền, Cửa Nam, Hà Nội 100000, Việt Nam",
+          "website": "https://baotanglichsu.vn/vi",
+          "lat": 21.0247084,
+          "lng": 105.8597281,
+          "cover": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "02",
+            "03A",
+            "11",
+            "24",
+            "31",
+            "34",
+            "35A",
+            "40",
+            "42",
+            "48",
+            "49",
+            "51",
+            "146",
+            "146CT",
+            "11CT",
+            "86CT",
+            "E07."
+          ],
+          "note": "Cơ sở 2 (216 Trần Quang Khải); dùng chung website và hiện vật với id 1",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 11,
+          "name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "type": "Quân sự",
+          "address": "108 Hoàng Quốc Việt, Nghĩa Đô, Hà Nội, Việt Nam",
+          "website": "https://vinpearl.com/vi/ghe-tham-bao-tang-luc-luong-tang-thiet-giap-chiem-nguong-bao-vat-quoc-gia",
+          "lat": 21.046703,
+          "lng": 105.794324,
+          "cover": "https://cdn.viettimes.vn/images/pZMzu19LymejPIzGaSDDcwql_owrEDK_1klbAGl1UiDr0ADrhb6AaFpRzPHH2MsE/4b_IPPM.jpg.avif",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 11:00, 14:00 – 16:00",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "28",
+            "33",
+            "144"
+          ],
+          "note": "Không tìm thấy website chính thức; link là bài du lịch",
+          "summary": "Bảo tàng chủ đề quân sự, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 6,
+          "name": "Bảo tàng Mỹ thuật Việt Nam",
+          "type": "Văn nghệ",
+          "address": "66 P. Nguyễn Thái Học, Ba Đình, Hà Nội 10000, Việt Nam",
+          "website": "https://vnfam.vn/vi",
+          "lat": 21.0307738,
+          "lng": 105.8370987,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/nguyenthithutrang/2024_11_12/7_ywht.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 17:00",
+          "ticketSummary": "40.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "144",
+            "159",
+            "E07",
+            "34",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 3,
+          "name": "Bảo tàng Phụ nữ Việt Nam",
+          "type": "Lịch sử",
+          "address": "36 Lý Thường Kiệt, Cửa Nam, Hà Nội, Việt Nam",
+          "website": "https://baotangphunu.org.vn/",
+          "lat": 21.0233702,
+          "lng": 105.8515546,
+          "cover": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "09A",
+            "08ACT",
+            "43",
+            "08A",
+            "159",
+            "31"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 16,
+          "name": "Bảo tàng Thiên nhiên Việt Nam",
+          "type": "Tự nhiên",
+          "address": "Cổng số 2 Viện Hàn Lâm Khoa học và Công nghệ Việt Nam, 18 Hoàng Quốc Việt, Nghĩa Đô, Hà Nội 100000, Việt Nam",
+          "website": "https://www.vnmn.ac.vn/",
+          "lat": 21.0479631,
+          "lng": 105.8005922,
+          "cover": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOVwzLVXS3vY0LZwSF2A6_ab/13_XNQL.jpg.avif",
+          "exhibitCount": 5,
+          "hoursSummary": "08:30 – 11:30, 13:30 – 16:30",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "144",
+            "33"
+          ],
+          "note": "Đóng cửa ngày lễ",
+          "summary": "Bảo tàng chủ đề tự nhiên, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 17,
+          "name": "Bảo tàng Tố Hữu",
+          "type": "Văn nghệ",
+          "address": "D9, Làng Quốc tế Thăng Long, Nghĩa Đô, Hà Nội, Việt Nam",
+          "website": "https://tohuu.org/",
+          "lat": 21.039851,
+          "lng": 105.7939169,
+          "cover": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650806918831486edb4047668e3b2824c828feeecdd_oncx.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "09:00 – 17:00",
+          "ticketSummary": "Miễn phí",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "13",
+            "97"
+          ],
+          "note": "Khách đoàn liên hệ trước",
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 7,
+          "name": "Bảo tàng Văn học Việt Nam",
+          "type": "Văn nghệ",
+          "address": "275 Đ. Âu Cơ, Tây Hồ, Hà Nội, Việt Nam",
+          "website": "https://baotangvanhoc.vn/",
+          "lat": 21.0709582,
+          "lng": 105.8245651,
+          "cover": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/z7991210563973_c4a4a4dee4c48a2e49d145fff6eb97b3-scaled.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 12:00, 13:30 – 17:00",
+          "ticketSummary": "Chưa có dữ liệu",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "31",
+            "146",
+            "41"
+          ],
+          "note": null,
+          "summary": "Bảo tàng chủ đề văn học – nghệ thuật, giới thiệu 5 hiện vật tiêu biểu."
+        },
+        {
+          "id": 9,
+          "name": "Nhà tù Hỏa Lò",
+          "type": "Lịch sử",
+          "address": "1 P. Hoả Lò, Trần Hưng Đạo, Hoàn Kiếm, Hà Nội, Việt Nam",
+          "website": "https://hoalo.vn/",
+          "lat": 21.0253077,
+          "lng": 105.8464684,
+          "cover": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "exhibitCount": 5,
+          "hoursSummary": "08:00 – 17:00",
+          "ticketSummary": "50.000 đ / người lớn",
+          "open": {
+            "known": true
+          },
+          "buses": [
+            "01",
+            "02",
+            "34",
+            "45",
+            "08BCT"
+          ],
+          "note": "Link gốc trỏ trang con /Home/QuyDinh, đã đổi về trang chủ",
+          "summary": "Bảo tàng chủ đề lịch sử, giới thiệu 5 hiện vật tiêu biểu."
+        }
+      ],
+      "sql": "SELECT m.id, m.name, m.type, m.address, ... \n  FROM v_museums m\n  WHERE m.geom && ST_MakeEnvelope(105.75, 20.95, 105.95, 21.1, 4326)\n  AND ST_Intersects(m.geom, ST_MakeEnvelope(105.75, 20.95, 105.95, 21.1, 4326))\n  ORDER BY m.name"
+    }
+  },
+  "distance": {
+    "status": 200,
+    "body": {
+      "meters": 1236,
+      "bearing": 250.18284748037325,
+      "line": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            105.8523,
+            21.0285
+          ],
+          [
+            105.8412,
+            21.0245
+          ]
+        ]
+      },
+      "sql": "WITH p AS (SELECT ST_SetSRID(ST_MakePoint(105.8523, 21.0285), 4326) AS a, ST_SetSRID(ST_MakePoint(105.8412, 21.0245), 4326) AS b)\n  SELECT ST_Distance(a::geography, b::geography) AS meters,\n  degrees(ST_Azimuth(a, b)) AS bearing,\n  ST_AsGeoJSON(ST_MakeLine(a, b)) AS line,\n  ST_Length(ST_MakeLine(a, b)::geography) AS line_m\n  FROM p"
+    }
+  },
+  "clusters": {
+    "status": 200,
+    "body": {
+      "eps": 1500,
+      "minpts": 2,
+      "noise": 4,
+      "clusters": [
+        {
+          "id": 0,
+          "n": 8,
+          "ids": [
+            1,
+            2,
+            3,
+            4,
+            6,
+            9,
+            13,
+            14
+          ],
+          "names": [
+            "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+            "Bảo tàng Công an nhân dân",
+            "Bảo tàng Phụ nữ Việt Nam",
+            "Bảo tàng Công an Hà Nội",
+            "Bảo tàng Mỹ thuật Việt Nam",
+            "Nhà tù Hỏa Lò",
+            "Bảo tàng Lịch sử Quốc gia (cơ sở 2)",
+            "Bảo tàng Hồ Chí Minh"
+          ],
+          "hull": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  105.845882771,
+                  21.020380765
+                ],
+                [
+                  105.8454359,
+                  21.020364139
+                ],
+                [
+                  105.844993473,
+                  21.020425466
+                ],
+                [
+                  105.844570781,
+                  21.020562626
+                ],
+                [
+                  105.844182433,
+                  21.020770879
+                ],
+                [
+                  105.843841851,
+                  21.021043028
+                ],
+                [
+                  105.83537604,
+                  21.029197144
+                ],
+                [
+                  105.83527535,
+                  21.02930033
+                ],
+                [
+                  105.830840231,
+                  21.034137884
+                ],
+                [
+                  105.830575531,
+                  21.034489496
+                ],
+                [
+                  105.830386707,
+                  21.034881877
+                ],
+                [
+                  105.830280621,
+                  21.035300768
+                ],
+                [
+                  105.830261129,
+                  21.035730949
+                ],
+                [
+                  105.830328941,
+                  21.036156785
+                ],
+                [
+                  105.830481592,
+                  21.036562803
+                ],
+                [
+                  105.830713537,
+                  21.036934249
+                ],
+                [
+                  105.831016346,
+                  21.037257623
+                ],
+                [
+                  105.831379017,
+                  21.037521176
+                ],
+                [
+                  105.831788369,
+                  21.037715329
+                ],
+                [
+                  105.832229527,
+                  21.037833026
+                ],
+                [
+                  105.83268646,
+                  21.037869991
+                ],
+                [
+                  105.833142562,
+                  21.037824881
+                ],
+                [
+                  105.833581259,
+                  21.037699334
+                ],
+                [
+                  105.859902152,
+                  21.027500384
+                ],
+                [
+                  105.860323627,
+                  21.027288801
+                ],
+                [
+                  105.860692233,
+                  21.027003165
+                ],
+                [
+                  105.861436132,
+                  21.026298958
+                ],
+                [
+                  105.861736174,
+                  21.025952169
+                ],
+                [
+                  105.86195764,
+                  21.025556714
+                ],
+                [
+                  105.862091866,
+                  21.025128065
+                ],
+                [
+                  105.862133598,
+                  21.024682995
+                ],
+                [
+                  105.862081207,
+                  21.024238921
+                ],
+                [
+                  105.861936741,
+                  21.023813217
+                ],
+                [
+                  105.861705855,
+                  21.023422541
+                ],
+                [
+                  105.861397584,
+                  21.023082179
+                ],
+                [
+                  105.861023989,
+                  21.022805449
+                ],
+                [
+                  105.86059969,
+                  21.022603179
+                ],
+                [
+                  105.860141287,
+                  21.022483283
+                ],
+                [
+                  105.851967906,
+                  21.021145099
+                ],
+                [
+                  105.851872782,
+                  21.021131357
+                ],
+                [
+                  105.845882771,
+                  21.020380765
+                ]
+              ]
+            ]
+          },
+          "centroid": {
+            "type": "Point",
+            "coordinates": [
+              105.84723505,
+              21.026511037
+            ]
+          }
+        },
+        {
+          "id": 1,
+          "n": 5,
+          "ids": [
+            8,
+            10,
+            11,
+            16,
+            17
+          ],
+          "names": [
+            "Bảo tàng Công binh",
+            "Bảo tàng Dân tộc học Việt Nam",
+            "Bảo tàng lực lượng Tăng Thiết Giáp",
+            "Bảo tàng Thiên nhiên Việt Nam",
+            "Bảo tàng Tố Hữu"
+          ],
+          "hull": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  105.794150519,
+                  21.037602962
+                ],
+                [
+                  105.793690423,
+                  21.037602318
+                ],
+                [
+                  105.793238609,
+                  21.03768391
+                ],
+                [
+                  105.792811601,
+                  21.037844756
+                ],
+                [
+                  105.792425013,
+                  21.038078973
+                ],
+                [
+                  105.792092984,
+                  21.038377995
+                ],
+                [
+                  105.791827657,
+                  21.038730888
+                ],
+                [
+                  105.791638736,
+                  21.039124745
+                ],
+                [
+                  105.79153313,
+                  21.039545163
+                ],
+                [
+                  105.791514701,
+                  21.039976766
+                ],
+                [
+                  105.791921692,
+                  21.046828775
+                ],
+                [
+                  105.791986429,
+                  21.047238021
+                ],
+                [
+                  105.792129596,
+                  21.047629316
+                ],
+                [
+                  105.792346392,
+                  21.047989531
+                ],
+                [
+                  105.792629543,
+                  21.048306581
+                ],
+                [
+                  105.792969548,
+                  21.048569826
+                ],
+                [
+                  105.807626254,
+                  21.057940038
+                ],
+                [
+                  105.808035098,
+                  21.058150115
+                ],
+                [
+                  105.808479419,
+                  21.058282261
+                ],
+                [
+                  105.808942546,
+                  21.058331517
+                ],
+                [
+                  105.8094071,
+                  21.058296035
+                ],
+                [
+                  105.809855651,
+                  21.058177146
+                ],
+                [
+                  105.810271368,
+                  21.057979311
+                ],
+                [
+                  105.810638654,
+                  21.057709953
+                ],
+                [
+                  105.810943726,
+                  21.057379179
+                ],
+                [
+                  105.811175138,
+                  21.056999401
+                ],
+                [
+                  105.811324209,
+                  21.056584868
+                ],
+                [
+                  105.811385346,
+                  21.056151133
+                ],
+                [
+                  105.811356255,
+                  21.055714471
+                ],
+                [
+                  105.81123803,
+                  21.055291266
+                ],
+                [
+                  105.811035105,
+                  21.054897396
+                ],
+                [
+                  105.800787878,
+                  21.039116522
+                ],
+                [
+                  105.800522104,
+                  21.038781413
+                ],
+                [
+                  105.800195136,
+                  21.038497992
+                ],
+                [
+                  105.79981816,
+                  21.038275954
+                ],
+                [
+                  105.799404075,
+                  21.038122897
+                ],
+                [
+                  105.798967047,
+                  21.038044058
+                ],
+                [
+                  105.794150519,
+                  21.037602962
+                ]
+              ]
+            ]
+          },
+          "centroid": {
+            "type": "Point",
+            "coordinates": [
+              105.79930944,
+              21.04617646
+            ]
+          }
+        }
+      ],
+      "sql": "WITH c AS (\n  SELECT id, name, type, geom,\n  ST_ClusterDBSCAN(ST_Transform(geom, 32648), eps := 1500, minpoints := 2) OVER () AS cid\n  FROM v_museums\n  )\n  SELECT cid, count(*)::int AS n, array_agg(id ORDER BY id) AS ids, array_agg(name ORDER BY id) AS names,\n  ST_AsGeoJSON(ST_Transform(ST_Buffer(ST_Transform(ST_ConvexHull(ST_Collect(geom)), 32648), 250), 4326)) AS hull,\n  ST_AsGeoJSON(ST_Centroid(ST_Collect(geom))) AS centroid\n  FROM c WHERE cid IS NOT NULL\n  GROUP BY cid ORDER BY n DESC"
+    }
+  },
+  "stats": {
+    "status": 200,
+    "body": {
+      "total": 17,
+      "exhibits": 80,
+      "byType": [
+        {
+          "type": "Lịch sử",
+          "n": 6
+        },
+        {
+          "type": "Quân sự",
+          "n": 5
+        },
+        {
+          "type": "Văn nghệ",
+          "n": 4
+        },
+        {
+          "type": "Tự nhiên",
+          "n": 2
+        }
+      ],
+      "extent": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.7542198,
+              20.9296175
+            ],
+            [
+              105.7542198,
+              21.0709582
+            ],
+            [
+              105.8597281,
+              21.0709582
+            ],
+            [
+              105.8597281,
+              20.9296175
+            ],
+            [
+              105.7542198,
+              20.9296175
+            ]
+          ]
+        ]
+      },
+      "hull": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              105.8468614,
+              20.9296175
+            ],
+            [
+              105.7542198,
+              21.0105541
+            ],
+            [
+              105.794324,
+              21.046703
+            ],
+            [
+              105.8245651,
+              21.0709582
+            ],
+            [
+              105.8597281,
+              21.0247084
+            ],
+            [
+              105.8468614,
+              20.9296175
+            ]
+          ]
+        ]
+      },
+      "hullKm2": 88.32723637012958
+    }
+  },
+  "exhibits": {
+    "status": 200,
+    "body": {
+      "count": 80,
+      "items": [
+        {
+          "id": 16,
+          "item_no": 1,
+          "name": "Máy đánh chữ – chuyên án Số 7 Ôn Như Hầu",
+          "description": "Chiếc máy đánh chữ được lưu giữ hàng chục năm, gắn với chuyên án Số 7 Ôn Như Hầu (1946) của Công an Hà Nội.",
+          "image_url": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "source_url": "https://daibieunhandan.vn/khi-hien-vat-lich-su-ke-lai-mot-chien-cong-giua-thoi-khac-ngan-can-treo-soi-toc-10421688.html",
+          "museum_id": "4",
+          "museum_name": "Bảo tàng Công an Hà Nội",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 17,
+          "item_no": 2,
+          "name": "Truyền đơn – chuyên án Số 7 Ôn Như Hầu",
+          "description": "Truyền đơn cũ dùng để tuyên truyền chống chính quyền, thu giữ trong chuyên án Số 7 Ôn Như Hầu.",
+          "image_url": "https://dbnd.1cdn.vn/2026/06/26/3f853e64_ea36_435f_9955_1229ae22a10e.webp",
+          "source_url": "https://daibieunhandan.vn/khi-hien-vat-lich-su-ke-lai-mot-chien-cong-giua-thoi-khac-ngan-can-treo-soi-toc-10421688.html",
+          "museum_id": "4",
+          "museum_name": "Bảo tàng Công an Hà Nội",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 18,
+          "item_no": 3,
+          "name": "Khu trưng bày chiến công của lực lượng An ninh nhân dân",
+          "description": "Không gian trưng bày tư liệu, hiện vật về các chiến công của lực lượng An ninh nhân dân Công an Thủ đô, tiêu biểu là chuyên án Số 7 Ôn Như Hầu (1946).",
+          "image_url": "https://dbnd.1cdn.vn/2026/07/03/dsc05212.jpeg",
+          "source_url": "https://daibieunhandan.vn/bien-bao-tang-thanh-san-khau-lich-su-mat-lenh-dem-cham-den-trai-tim-nguoi-xem-10422536.html",
+          "museum_id": "4",
+          "museum_name": "Bảo tàng Công an Hà Nội",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 19,
+          "item_no": 4,
+          "name": "Bức tường tri ân các anh hùng liệt sĩ",
+          "description": "Bức tường ghi danh, tri ân các cán bộ, chiến sĩ Công an Hà Nội đã hy sinh vì sự bình yên của Thủ đô; nơi khách tham quan dâng hương, tưởng niệm.",
+          "image_url": "https://dbnd.1cdn.vn/2026/07/03/dsc05059.jpeg",
+          "source_url": "https://daibieunhandan.vn/bien-bao-tang-thanh-san-khau-lich-su-mat-lenh-dem-cham-den-trai-tim-nguoi-xem-10422536.html",
+          "museum_id": "4",
+          "museum_name": "Bảo tàng Công an Hà Nội",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 20,
+          "item_no": 5,
+          "name": "Phòng trải nghiệm \"Làm thẻ căn cước công dân năm 1945\"",
+          "description": "Không gian trải nghiệm cho khách làm thẻ căn cước theo mẫu năm 1945 (không gian trưng bày, không phải hiện vật đơn lẻ).",
+          "image_url": "https://dbnd.1cdn.vn/2025/10/24/gen-h-z7150025368831_25c6b840b9731652bc73a80a56ba0c69.jpg",
+          "source_url": "https://daibieunhandan.vn/bao-tang-cong-an-ha-noi-so-hoa-lich-su-trai-nghiem-3d-tour-thuc-te-ao-tai-hien-80-nam-chien-dau-10392759.html",
+          "museum_id": "4",
+          "museum_name": "Bảo tàng Công an Hà Nội",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 6,
+          "item_no": 1,
+          "name": "Kỷ vật của Liệt sĩ Nguyễn Đăng Nhân",
+          "description": "Kỷ vật do gia đình liệt sĩ Nguyễn Đăng Nhân (Công an xã Ea Ktur, Cư Kuin, Đắk Lắk) trao tặng Bảo tàng CAND ngày 19/3/2024.",
+          "image_url": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/3-2-e1742952377575.jpg",
+          "source_url": "https://baotangcongan.com.vn/hien-vat/tam-guong-hy-sinh-vi-an-ninh-to-quoc-cua-nguoi-doan-vien-thanh-nien-cong-san-ho-chi-minh-nguoi-chien-si-cong-an-nhan-dan/",
+          "museum_id": "2",
+          "museum_name": "Bảo tàng Công an nhân dân",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 7,
+          "item_no": 2,
+          "name": "Tài liệu, hiện vật CAND trong chiến dịch Điện Biên Phủ",
+          "description": "Nhóm tài liệu, hiện vật ghi nhận đóng góp của lực lượng Công an nhân dân trong chiến dịch Điện Biên Phủ năm 1954.",
+          "image_url": "https://baotangcongan.com.vn/wp-content/uploads/2025/03/12.jpg",
+          "source_url": "https://baotangcongan.com.vn/hien-vat/cong-an-nhan-dan-vang-mai-ban-hung-ca-dien-bien-lich-su/",
+          "museum_id": "2",
+          "museum_name": "Bảo tàng Công an nhân dân",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 8,
+          "item_no": 3,
+          "name": "Sách \"Cách làm việc của một cấp ủy\" – Trần Quốc Hoàn",
+          "description": "Cuốn sách của đồng chí Trần Quốc Hoàn (1916–1986), viết khi làm Bí thư Đặc Khu ủy Hà Nội, được phát hành rộng rãi làm tài liệu học tập.",
+          "image_url": "https://baotangcongan.com.vn/wp-content/uploads/2025/04/Picture1-e1744013447986.jpg",
+          "source_url": "https://baotangcongan.com.vn/hien-vat/cuon-sach-cach-lam-viec-cua-mot-cap-uy-cua-dong-chi-bo-truong-tran-quoc-hoan/",
+          "museum_id": "2",
+          "museum_name": "Bảo tàng Công an nhân dân",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 9,
+          "item_no": 4,
+          "name": "Bản in thẻ căn cước (1950–1952)",
+          "description": "Các bản in thẻ căn cước giả của địch, được làm trong giai đoạn 1950–1952 để phục vụ cán bộ, chiến sĩ công an nội thành Hà Nội hoạt động trong vùng tạm chiếm.",
+          "image_url": "https://static-images.vnncdn.net/files/publish/2023/8/18/w-dfa5141c213ff361aa2e-1-490.jpg",
+          "source_url": "https://vietnamnet.vn/ben-trong-bao-tang-cong-an-nhan-dan-2179032.html",
+          "museum_id": "2",
+          "museum_name": "Bảo tàng Công an nhân dân",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 10,
+          "item_no": 5,
+          "name": "Súng phòng lựu, máy phát điện thời kháng chiến chống Pháp",
+          "description": "Kỷ vật của lực lượng Công an nhân dân thời kháng chiến chống Pháp, gồm súng phòng lựu và máy phát điện được sử dụng trong chiến đấu, công tác.",
+          "image_url": "https://static-images.vnncdn.net/files/publish/2023/8/18/w-bcf6f06ec44d16134f5c-1-491.jpg",
+          "source_url": "https://vietnamnet.vn/ben-trong-bao-tang-cong-an-nhan-dan-2179032.html",
+          "museum_id": "2",
+          "museum_name": "Bảo tàng Công an nhân dân",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 31,
+          "item_no": 1,
+          "name": "Xe lội nước V003",
+          "description": "Xe lội nước dùng đưa bộ binh, cơ giới vượt sông trong kháng chiến chống Mỹ; trưng bày ở khu ngoài trời (~600 m²).",
+          "image_url": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "source_url": "https://mytour.vn/vi/blog/bai-viet/bao-tang-cong-binh-net-dac-sac-ve-lich-su-ha-noi.html",
+          "museum_id": "8",
+          "museum_name": "Bảo tàng Công binh",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 32,
+          "item_no": 2,
+          "name": "Cano",
+          "description": "Cano công binh dùng trong vượt sông, bảo đảm giao thông; trưng bày ở khu ngoài trời.",
+          "image_url": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "source_url": "https://mytour.vn/vi/blog/bai-viet/bao-tang-cong-binh-net-dac-sac-ve-lich-su-ha-noi.html",
+          "museum_id": "8",
+          "museum_name": "Bảo tàng Công binh",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 33,
+          "item_no": 3,
+          "name": "Máy ủi",
+          "description": "Máy ủi công binh dùng mở đường, san lấp hố bom; trưng bày ở khu ngoài trời.",
+          "image_url": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Mir/anh-mo-ta.png",
+          "source_url": "https://mytour.vn/vi/blog/bai-viet/bao-tang-cong-binh-net-dac-sac-ve-lich-su-ha-noi.html",
+          "museum_id": "8",
+          "museum_name": "Bảo tàng Công binh",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 34,
+          "item_no": 4,
+          "name": "Máy dò mìn",
+          "description": "Các loại máy dò mìn từ cơ bản đến hiện đại, trưng bày ở tầng 1.",
+          "image_url": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Vik/anh-mo-ta.png",
+          "source_url": "https://mytour.vn/vi/blog/bai-viet/bao-tang-cong-binh-net-dac-sac-ve-lich-su-ha-noi.html",
+          "museum_id": "8",
+          "museum_name": "Bảo tàng Công binh",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 35,
+          "item_no": 5,
+          "name": "Bom, mìn các cỡ",
+          "description": "Các loại bom, mìn, vật nổ dùng trong các cuộc chiến tranh ở Việt Nam, có quả nặng tới 500 kg; trưng bày ở tầng 1.",
+          "image_url": "https://img.tripi.vn/cdn-cgi/image/width=700,height=700/https://gcs.tripi.vn/public-tripi/tripi-feed/img/476152Vik/anh-mo-ta.png",
+          "source_url": "https://mytour.vn/vi/blog/bai-viet/bao-tang-cong-binh-net-dac-sac-ve-lich-su-ha-noi.html",
+          "museum_id": "8",
+          "museum_name": "Bảo tàng Công binh",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 41,
+          "item_no": 1,
+          "name": "Nhà rông của người Ba Na",
+          "description": "Ngôi nhà rông của người Ba Na (Tây Nguyên) được dựng lại trong khu trưng bày ngoài trời của bảo tàng; nhà sinh hoạt cộng đồng mái cao vút, nơi hội họp và tổ chức lễ hội của buôn làng.",
+          "image_url": "https://daknong.1cdn.vn/2025/11/07/lh3.googleusercontent.com-proxy-_ofr0kggooyb-bp5xtvc4ydckqtoypdfhsgwegusrvoixhmbpvrjphg3fbxquxw45evw1b5dttmiw54_kg3qlr4-cfkpx0hunrhhbvccbzvd58w.jpg",
+          "source_url": "https://baolamdong.vn/bao-tang-dan-toc-hoc-chuyen-du-hanh-van-hoa-giua-long-ha-noi-400534.html",
+          "museum_id": "10",
+          "museum_name": "Bảo tàng Dân tộc học Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 42,
+          "item_no": 2,
+          "name": "Áo dài của người Dao Đỏ",
+          "description": "Sưu tầm năm 1995 tại Na Hang, Tuyên Quang. Áo phụ nữ dài đến mắt cá chân, xẻ ngực, bằng vải bông nhuộm chàm, trang trí thêu và ghép vải.",
+          "image_url": "https://www.vme.org.vn/content/uploads/cms/2025/11/18/ao-nguoi-dao-do.png",
+          "source_url": "https://www.vme.org.vn/vi/p/ao-dai-cua-nguoi-dao-do-98341.html",
+          "museum_id": "10",
+          "museum_name": "Bảo tàng Dân tộc học Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 43,
+          "item_no": 3,
+          "name": "Trống Paranưng của người Chăm",
+          "description": "Trống một mặt, hình trụ, cao khoảng 15 cm, làm bằng gỗ; cùng kèn Saranai và trống Ghi-năng là bộ nhạc cụ chính trong nghi lễ của người Chăm.",
+          "image_url": "https://www.vme.org.vn/content/uploads/cms/2024/12/02/trong-paranung-2.jpg",
+          "source_url": "https://www.vme.org.vn/vi/p/trong-paranung-cua-nguoi-cham-26069.html",
+          "museum_id": "10",
+          "museum_name": "Bảo tàng Dân tộc học Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 44,
+          "item_no": 4,
+          "name": "Sách lá buông của người Khơ-me",
+          "description": "Tài liệu cổ khắc chữ trên lá cây buông (dài ~60 cm, rộng 5 cm), lưu giữ chủ yếu ở chùa Phật giáo Nam Tông.",
+          "image_url": "https://www.vme.org.vn/content/uploads/cms/2024/09/25/sach-la-buong1.png",
+          "source_url": "https://www.vme.org.vn/vi/p/sach-la-buong-cua-nguoi-kho-me-40437.html",
+          "museum_id": "10",
+          "museum_name": "Bảo tàng Dân tộc học Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 45,
+          "item_no": 5,
+          "name": "Gùi có nắp của người Ê-đê",
+          "description": "Gùi sơ-tiêng đan hai lớp bằng nan lồ ô, nắp hình nón, dùng đựng của cải, tư trang trong gia đình khá giả.",
+          "image_url": "https://www.vme.org.vn/content/uploads/cms/2024/09/25/gui-co-nap.png",
+          "source_url": "https://www.vme.org.vn/vi/p/gui-co-nap-cua-nguoi-e-de-44358.html",
+          "museum_id": "10",
+          "museum_name": "Bảo tàng Dân tộc học Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 51,
+          "item_no": 1,
+          "name": "Đôi tượng nghê đồng",
+          "description": "Bảo vật quốc gia đợt 13 (Quyết định 1712/QĐ-TTg ngày 31/12/2024).",
+          "image_url": "https://baotanghanoi.com.vn/wp-content/uploads/2025/01/nghedong.jpg",
+          "source_url": "https://baotanghanoi.com.vn/gioi-thieu-bao-vat-quoc-giadoi-tuong-nghe-dong/",
+          "museum_id": "12",
+          "museum_name": "Bảo tàng Hà Nội",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 52,
+          "item_no": 2,
+          "name": "Lẫy nỏ đồng mộ cổ Ninh Sơn",
+          "description": "Lẫy nỏ bằng đồng tìm thấy ở mộ cổ Ninh Sơn (Chúc Sơn, Chương Mỹ) khi làm đường.",
+          "image_url": "https://baotanghanoi.com.vn/wp-content/uploads/2026/10/anh.jpg",
+          "source_url": "https://baotanghanoi.com.vn/lay-no-dong-tai-mo-co-ninh-son/",
+          "museum_id": "12",
+          "museum_name": "Bảo tàng Hà Nội",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 53,
+          "item_no": 3,
+          "name": "Tranh \"Canh nông chi đồ\"",
+          "description": "Bức tranh về trồng lúa nước và đời sống cư dân nông nghiệp trong sưu tập của Bảo tàng Hà Nội.",
+          "image_url": "https://baotanghanoi.com.vn/wp-content/uploads/2026/08/anh-1-1.jpg",
+          "source_url": "https://baotanghanoi.com.vn/trong-lua-nuoc-va-doi-song-cu-dan-nong-nghiep-qua-nghien-cuu-buc-tranh-canh-nong-chi-do-tai-bao-tang-ha-noi/",
+          "museum_id": "12",
+          "museum_name": "Bảo tàng Hà Nội",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 54,
+          "item_no": 4,
+          "name": "Chiếc khăn kỷ vật",
+          "description": "Kỷ vật gia đình mang ký ức và tình cảm được nâng niu qua năm tháng.",
+          "image_url": "https://baotanghanoi.com.vn/wp-content/uploads/2026/10/anh-dai-dien.jpg",
+          "source_url": "https://baotanghanoi.com.vn/chiec-khan-ky-vat-hanh-trinh-va-ki-uc/",
+          "museum_id": "12",
+          "museum_name": "Bảo tàng Hà Nội",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 55,
+          "item_no": 5,
+          "name": "Đầu tàu hơi nước 141-179",
+          "description": "Đầu máy hơi nước \"Tự Lực\" 141-179 do Nhà máy xe lửa Gia Lâm chế tạo khoảng năm 1965–1966 theo thiết kế dòng 141 Mikado. Dài ~19 m, nặng ~100 tấn; từng kéo đoàn tàu Thống Nhất Bắc – Nam sau 1975, là một trong 3 đầu máy Tự Lực còn lại ở Việt Nam.",
+          "image_url": "https://media.baovanhoa.vn/zoom/700_500/Portals/0/EasyGalleryImages/1/70250/z4862634335237_7f762dcefcc696a507984156f630df4b.jpg",
+          "source_url": "https://baovanhoa.vn/cong-nghiep-van-hoa/trung-bay-dau-may-xe-lua-hoi-nuoc-tai-le-hoi-thiet-ke-sang-tao-ha-noi-2023-76052.html",
+          "museum_id": "12",
+          "museum_name": "Bảo tàng Hà Nội",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 56,
+          "item_no": 1,
+          "name": "Đồng tiền VNDCCH in chân dung Chủ tịch Hồ Chí Minh",
+          "description": "Những đồng tiền kim loại đầu tiên của nước Việt Nam Dân chủ Cộng hòa, phát hành từ 01/12/1945.",
+          "image_url": "https://baotanghochiminh.vn/pic/Customer/3_639255810916492443_HasThumb.png",
+          "source_url": "https://baotanghochiminh.vn/hien-vat-ke-chuyen-dong-tien-nuoc-viet-nam-dan-chu-cong-hoa-in-hinh-chan-dung-chu-tich-ho-chi-minh.htm",
+          "museum_id": "14",
+          "museum_name": "Bảo tàng Hồ Chí Minh",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 57,
+          "item_no": 2,
+          "name": "Bức ảnh \"Mẹ con ngày gặp mặt\"",
+          "description": "Ảnh của nghệ sĩ Lâm Hồng Long (TTXVN) chụp ngày 6/5/1975 tại cảng Rạch Dừa.",
+          "image_url": "https://baotanghochiminh.vn/pic/Customer/me-con-ng_639204872483241608_HasThumb.png",
+          "source_url": "https://baotanghochiminh.vn/hien-vat-ke-chuyen-buc-anh-me-con-ngay-gap-mat.htm",
+          "museum_id": "14",
+          "museum_name": "Bảo tàng Hồ Chí Minh",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 58,
+          "item_no": 3,
+          "name": "Tặng phẩm \"Tập thơ Trọng Tuyển\"",
+          "description": "Tặng phẩm do Đoàn đại biểu Mặt trận Dân tộc Giải phóng miền Nam Việt Nam mang ra kính tặng Bác Hồ năm 1962.",
+          "image_url": "https://baotanghochiminh.vn/pic/Customer/tap-tho-t_639197911348662117_HasThumb.png",
+          "source_url": "https://baotanghochiminh.vn/hien-vat-ke-chuyen-tang-pham-tap-tho-trong-tuyen-kinh-tang-bac-ho.htm",
+          "museum_id": "14",
+          "museum_name": "Bảo tàng Hồ Chí Minh",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 59,
+          "item_no": 4,
+          "name": "Báo \"Lính kách mệnh\" số 2 (02/1927)",
+          "description": "Báo in trên giấy sáp, khổ nhỏ, đóng thành tập; số 2 xuất bản tháng 02/1927.",
+          "image_url": "https://baotanghochiminh.vn/pic/Customer/Bao-linh-_639197902796442533_HasThumb.png",
+          "source_url": "https://baotanghochiminh.vn/hien-vat-ke-chuyen-bao-linh-kach-menh-so-2-thang-02-1927.htm",
+          "museum_id": "14",
+          "museum_name": "Bảo tàng Hồ Chí Minh",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 60,
+          "item_no": 5,
+          "name": "Bộ đồ ăn của Chủ tịch Hồ Chí Minh",
+          "description": "Bộ đồ ăn và thực đơn hằng ngày của Bác, giới thiệu trong triển lãm \"Những tấm gương bình dị mà cao quý\" 2026.",
+          "image_url": "https://baotanghochiminh.vn/pic/Customer/Untitled_639189459048023713_HasThumb.png",
+          "source_url": "https://baotanghochiminh.vn/hien-vat-ke-chuyen-bo-do-an-cua-chu-tich-ho-chi-minh.htm",
+          "museum_id": "14",
+          "museum_name": "Bảo tàng Hồ Chí Minh",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 76,
+          "item_no": 1,
+          "name": "Bản đồ Quyết tâm Chiến dịch Hồ Chí Minh",
+          "description": "Bảo vật quốc gia. Bản đồ được vẽ từ 15 đến 21/4/1975 tại Sở chỉ huy Chiến dịch ở Tà Thiết, Lộc Ninh; kế hoạch chiến dịch được hoàn chỉnh ngày 22/4/1975 với chữ ký của đồng chí Văn Tiến Dũng và Phạm Hùng.",
+          "image_url": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-6-15185027-edit-110918.jpg?w=768&q=85",
+          "source_url": "https://voh.com.vn/doi-song/cac-bao-vat-quoc-gia-tai-bao-tang-lich-su-quan-su-viet-nam-578164.html",
+          "museum_id": "18",
+          "museum_name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 77,
+          "item_no": 2,
+          "name": "Máy bay MiG-21 số hiệu 5121",
+          "description": "Bảo vật quốc gia. Máy bay tiêm kích MiG-21 do Liên Xô sản xuất, tham gia chiến dịch \"Hà Nội – Điện Biên Phủ trên không\"; đêm 27/12/1972 phi công Phạm Tuân lái chiếc máy bay này bắn rơi một B-52 của Mỹ.",
+          "image_url": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-2-15155869-edit-110758.jpg?w=768&q=85",
+          "source_url": "https://voh.com.vn/doi-song/cac-bao-vat-quoc-gia-tai-bao-tang-lich-su-quan-su-viet-nam-578164.html",
+          "museum_id": "18",
+          "museum_name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 78,
+          "item_no": 3,
+          "name": "Máy bay MiG-21 số hiệu 4324",
+          "description": "Bảo vật quốc gia. MiG-21 do Liên Xô sản xuất năm 1965, phục vụ Trung đoàn 921 từ 1/1967 đến 5/1969; trên thân có 14 ngôi sao đỏ, ghi nhận 9 phi công đã lái nó bắn rơi 14 máy bay Mỹ.",
+          "image_url": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-15125587-edit-110708.jpg?w=768&q=85",
+          "source_url": "https://voh.com.vn/doi-song/cac-bao-vat-quoc-gia-tai-bao-tang-lich-su-quan-su-viet-nam-578164.html",
+          "museum_id": "18",
+          "museum_name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 79,
+          "item_no": 4,
+          "name": "Xe tăng T-54B số hiệu 843",
+          "description": "Bảo vật quốc gia. Ngày 30/4/1975, xe T-54B số hiệu 843 dẫn đầu đội hình tiến vào Sài Gòn, bắn cháy 3 xe địch và khoảng 11 giờ húc vào cổng phụ Dinh Độc Lập; đại đội trưởng Bùi Quang Thận sau đó cắm cờ trên nóc Dinh.",
+          "image_url": "https://image.voh.com.vn/voh/image/2025/01/31/4-bao-vat-bao-tang-lich-su-quan-su-viet-nam-3-15142014-edit-110841.jpg?w=768&q=85",
+          "source_url": "https://voh.com.vn/doi-song/cac-bao-vat-quoc-gia-tai-bao-tang-lich-su-quan-su-viet-nam-578164.html",
+          "museum_id": "18",
+          "museum_name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 80,
+          "item_no": 5,
+          "name": "Lựu pháo 105 mm bắn mở màn Chiến dịch Điện Biên Phủ",
+          "description": "Lựu pháo 105 mm (số hiệu 14683) do Mỹ viện trợ cho Pháp, bị ta thu năm 1952 trong Chiến dịch Tây Bắc; ngày 13/3/1954 bắn những loạt đạn đầu tiên vào cứ điểm Him Lam, mở màn Chiến dịch Điện Biên Phủ.",
+          "image_url": "https://cdn-i.vtcnews.vn/resize/th/upload/2024/04/26/phao-105-12245662.jpg",
+          "source_url": "https://vtcnews.vn/nhung-khau-phao-giup-chien-si-dien-bien-lam-nen-chien-thang-chan-dong-dia-cau-ar867645.html",
+          "museum_id": "18",
+          "museum_name": "Bảo tàng Lịch sử Quân sự Việt Nam",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 1,
+          "item_no": 1,
+          "name": "Trống đồng Ngọc Lũ",
+          "description": "Bảo vật quốc gia đợt 1 (2012). Trống văn hóa Đông Sơn, khoảng 2.000–2.500 năm tuổi; mặt rộng 79,3 cm, cao 63 cm; phát hiện năm 1893 khi đắp đê ở Như Trác (Lý Nhân, Hà Nam).",
+          "image_url": "https://baotanglichsu.vn/DataFiles/asset/upload/bao-vat-quoc-gia/1.jpg",
+          "source_url": "https://baotanglichsu.vn/vi/Articles/1001/28538/bao-vat-quoc-gia-viet-nam-trong-djong-ngoc-lu.html",
+          "museum_id": "1",
+          "museum_name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 2,
+          "item_no": 2,
+          "name": "Trống đồng Hoàng Hạ",
+          "description": "Bảo vật quốc gia. Trống văn hóa Đông Sơn, khoảng 2.000–2.500 năm tuổi, phát hiện ở Phú Xuyên (Hà Nội); mặt rộng 78,5 cm, cao 61,5 cm, có mặt trời 16 tia cùng cảnh sinh hoạt, chiến trận.",
+          "image_url": "https://baotanglichsu.vn/DataFiles/2023/02/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/20.2.2023/Bao%20vat%20quoc%20gia%20Trong%20Hoang%20Ha/Trong%20Hoang%20Ha%201.jpg",
+          "source_url": "https://baotanglichsu.vn/vi/Articles/1001/73731/bao-vat-quoc-gia-trong-hoang-ha.html",
+          "museum_id": "1",
+          "museum_name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 3,
+          "item_no": 3,
+          "name": "Thạp đồng Đào Thịnh",
+          "description": "Bảo vật quốc gia. Thạp đồng văn hóa Đông Sơn phát hiện ở Đào Thịnh (Trấn Yên, Yên Bái), cao 90 cm; nắp có mặt trời 12 tia và bốn cặp nam nữ, thân có băng hoa văn chiến thuyền.",
+          "image_url": "https://baotanglichsu.vn/DataFiles/2023/03/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/27.3.2023/Bao%20vat%20quoc%20gia%20-%20Thap%20Dao%20Thinh/Thap%20dong%20Dao%20Thinh%201.jpg",
+          "source_url": "https://baotanglichsu.vn/vi/Articles/1001/73800/bao-vat-quoc-gia-thap-djao-thinh.html",
+          "museum_id": "1",
+          "museum_name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 4,
+          "item_no": 4,
+          "name": "Tượng \"Chân dung Chủ tịch Hồ Chí Minh\" (1946)",
+          "description": "Bảo vật quốc gia đợt 11. Tác phẩm của nữ điêu khắc gia đầu tiên của Việt Nam Nguyễn Thị Kim, sáng tác tháng 5/1946, đoạt giải Triển lãm \"Mỹ thuật Tháng Tám\" năm 1946.",
+          "image_url": "https://baotanglichsu.vn/DataFiles/2023/02/News/Ti%E1%BA%BFng%20Vi%E1%BB%87t/2.2.2023/Bao%20vat%20quoc%20gia%20Tuong%20chan%20dung%20CTHCM/1.jpg",
+          "source_url": "https://baotanglichsu.vn/vi/Articles/1001/73683/tuong-chan-dung-chu-tich-ho-chi-minh-nam-1946-bao-vat-quoc-gia-tai-bao-tang-lich-su-quoc-gia.html",
+          "museum_id": "1",
+          "museum_name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 5,
+          "item_no": 5,
+          "name": "Chiếc lược đồi mồi \"Kỷ niệm Đảo Côn Lôn 1917\"",
+          "description": "Chiếc lược đồi mồi khắc dòng chữ \"KY-NIEM ĐAO CON-LON 1917 NGUYEN-THI-THANH\", gắn với hành trình hơn bốn thập niên qua các dấu mốc cách mạng Việt Nam.",
+          "image_url": "https://baotanglichsu.vn/DataFiles/2026/09/News/Tieng%20Viet/16.9.2026/Chiec%20luoc%20doi%20moi%20va%20hanh%20trinh%20cua%20mot%20ky%20vat%20dac%20biet/1.JPG",
+          "source_url": "https://baotanglichsu.vn/vi/Articles/1002/76732/chiec-luoc-djoi-moi-va-hanh-trinh-cua-mot-ky-vat-djac-biet.html",
+          "museum_id": "1",
+          "museum_name": "Bảo tàng Lịch sử Quốc gia (cơ sở 1)",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 46,
+          "item_no": 1,
+          "name": "Xe tăng 390",
+          "description": "Xe tăng T-59 số hiệu 390 (Trung Quốc sản xuất theo mẫu T-54A, viện trợ cho Việt Nam năm 1969). Trưa 30/4/1975, xe 390 húc đổ cổng chính Dinh Độc Lập, yểm trợ đồng chí Bùi Quang Thận cắm cờ trên nóc Dinh. Được công nhận Bảo vật quốc gia năm 2012.",
+          "image_url": "https://cdn.viettimes.vn/images/pZMzu19LymejPIzGaSDDcwql_owrEDK_1klbAGl1UiDr0ADrhb6AaFpRzPHH2MsE/4b_IPPM.jpg.avif",
+          "source_url": "https://viettimes.vn/hai-chiec-xe-tang-dau-tien-tien-vao-dinh-doc-lap-gio-ra-sao-post26321.html",
+          "museum_id": "11",
+          "museum_name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 47,
+          "item_no": 2,
+          "name": "Xe tăng T-34 số hiệu 114",
+          "description": "Xe tăng T-34 số hiệu 114 thuộc Trung đoàn xe tăng 202, đơn vị tăng đầu tiên của QĐND Việt Nam. Ngày 13/7/1960, xe do trung sĩ Đào Văn Bàn lái đã để lại vết xích xe tăng đầu tiên trên đất Việt Nam.",
+          "image_url": "https://images2.thanhnien.vn/528068263637045248/2026/8/15/tnw-k14-17868086698652115254354.jpg",
+          "source_url": "https://thanhnien.vn/xe-tang-t-34-cu-nguoi-moi-ta-185260815230828046.htm",
+          "museum_id": "11",
+          "museum_name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 48,
+          "item_no": 3,
+          "name": "Xe tăng lội nước PT-76",
+          "description": "Xe tăng lội nước hạng nhẹ do Liên Xô sản xuất, Việt Nam nhận từ năm 1962; trưng bày ở khu ngoài trời.",
+          "image_url": "https://cdn.xanhsm.com/2024/12/2b3c20db-bao-tang-tang-thiet-giap-9.jpg",
+          "source_url": "https://www.greensm.com/vn-vi/news/bao-tang-luc-luong-tang-tiet-giap/",
+          "museum_id": "11",
+          "museum_name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 49,
+          "item_no": 4,
+          "name": "Xe tăng T-54",
+          "description": "Xe tăng chủ lực T-54 trưng bày ở khu ngoài trời, gắn với các trận đánh trong Chiến dịch Hồ Chí Minh.",
+          "image_url": "https://cdn.xanhsm.com/2024/12/2b3c20db-bao-tang-tang-thiet-giap-9.jpg",
+          "source_url": "https://www.greensm.com/vn-vi/news/bao-tang-luc-luong-tang-tiet-giap/",
+          "museum_id": "11",
+          "museum_name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 50,
+          "item_no": 5,
+          "name": "Mũ, quần áo, quân hiệu bộ đội Tăng Thiết giáp",
+          "description": "Kỷ vật cá nhân của bộ đội Tăng Thiết giáp trưng bày trong các phòng theo giai đoạn 1959 đến nay.",
+          "image_url": "https://cdn.xanhsm.com/2024/12/7d40ea5e-bao-tang-tang-thiet-giap-4.jpg",
+          "source_url": "https://www.greensm.com/vn-vi/news/bao-tang-luc-luong-tang-tiet-giap/",
+          "museum_id": "11",
+          "museum_name": "Bảo tàng lực lượng Tăng Thiết Giáp",
+          "museum_type": "Quân sự"
+        },
+        {
+          "id": 21,
+          "item_no": 1,
+          "name": "Những sườn đồi ở Deli Ibrahim (Algiers)",
+          "description": "Tranh sơn dầu năm 1908 của vua Hàm Nghi (1871–1944), vẽ phong cảnh đồi quê gần nơi ông sống lưu đày ở Alger, cảnh hoàng hôn ngược sáng theo lối chấm màu chịu ảnh hưởng hội họa Pháp cuối thế kỷ 19. Tranh từng triển lãm tại Paris năm 1926, ký tên \"Tử Xuân\"; hậu duệ vua Hàm Nghi hiến tặng Bảo tàng Mỹ thuật Việt Nam ngày 12/11/2024.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/nguyenthithutrang/2024_11_12/7_ywht.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/co-hoi-chiem-nguong-tac-pham-cua-vua-ham-nghi-tai-bao-tang-my-thuat-viet-nam-111396.html",
+          "museum_id": "6",
+          "museum_name": "Bảo tàng Mỹ thuật Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 22,
+          "item_no": 2,
+          "name": "Tượng Phật Bà Quan Âm chùa Hội Hạ",
+          "description": "Bảo vật quốc gia (2013). Tượng gỗ phủ sơn, phong cách nghệ thuật thế kỷ 16, cao 315 cm, nặng khoảng 3 tấn, ghép từ nhiều mảnh gỗ; một trong những pho tượng Quan Âm bằng gỗ lớn và đẹp nhất Việt Nam, gốc từ chùa Hội Hạ (Vĩnh Phúc).",
+          "image_url": "https://cdn.baophapluat.vn/w1280/uploaded/nguyenductung/2023_02_12/anh-2-3226.jpg",
+          "source_url": "https://baophapluat.vn/9-bao-vat-quoc-gia-o-bao-tang-my-thuat-viet-nam-post466584.html",
+          "museum_id": "6",
+          "museum_name": "Bảo tàng Mỹ thuật Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 23,
+          "item_no": 3,
+          "name": "Em Thúy – Trần Văn Cẩn",
+          "description": "Bảo vật quốc gia (2013). Tranh sơn dầu năm 1943 của họa sĩ Trần Văn Cẩn, kích thước 60,5 × 45,5 cm; bức chân dung nổi bật của hội họa hiện đại Việt Nam với bố cục giản dị.",
+          "image_url": "https://cdn.baophapluat.vn/w1280/uploaded/nguyenductung/2023_02_12/anh-5-6009.jpg",
+          "source_url": "https://baophapluat.vn/9-bao-vat-quoc-gia-o-bao-tang-my-thuat-viet-nam-post466584.html",
+          "museum_id": "6",
+          "museum_name": "Bảo tàng Mỹ thuật Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 24,
+          "item_no": 4,
+          "name": "Bình phong – Nguyễn Gia Trí",
+          "description": "Bảo vật quốc gia (2017). Bộ bình phong sơn mài 8 tấm vẽ hai mặt, sáng tác năm 1939, đánh dấu giai đoạn đầu sự nghiệp sơn mài của họa sĩ Nguyễn Gia Trí.",
+          "image_url": "https://cdn.baophapluat.vn/w1280/uploaded/nguyenductung/2023_02_12/anh-4-7285.jpg",
+          "source_url": "https://baophapluat.vn/9-bao-vat-quoc-gia-o-bao-tang-my-thuat-viet-nam-post466584.html",
+          "museum_id": "6",
+          "museum_name": "Bảo tàng Mỹ thuật Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 25,
+          "item_no": 5,
+          "name": "Kết nạp Đảng ở Điện Biên Phủ – Nguyễn Sáng",
+          "description": "Bảo vật quốc gia (Quyết định 2599/QĐ-TTg ngày 30/12/2013). Tranh sơn mài năm 1963 của danh họa Nguyễn Sáng, hiện lưu giữ tại Bảo tàng Mỹ thuật Việt Nam.",
+          "image_url": "https://nhandan.vn/special/danh-hoa-nguyen-sang-va-bao-vat-quoc-gia-ket-nap-dang-o-dien-bien-phu/assets/La43pR2ixc/ketnapdang-800x505.jpg",
+          "source_url": "https://nhandan.vn/special/danh-hoa-nguyen-sang-va-bao-vat-quoc-gia-ket-nap-dang-o-dien-bien-phu/index.html",
+          "museum_id": "6",
+          "museum_name": "Bảo tàng Mỹ thuật Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 11,
+          "item_no": 1,
+          "name": "Thẻ nhà báo của bà Dương Thị Duyên tại Hội nghị Paris",
+          "description": "Thẻ nhà báo của bà Dương Thị Duyên – nữ nhà báo duy nhất trong phái đoàn Chính phủ Việt Nam Dân chủ Cộng hòa tại Hội nghị Paris.",
+          "image_url": "https://baotangphunu.org.vn/wp-content/uploads/2023/06/thẻ-1.png",
+          "source_url": "https://baotangphunu.org.vn/the-nha-bao-cua-nu-nha-bao-duy-nhat-trong-chinh-phu-viet-nam-dan-chu-cong-hoa-tai-hoi-nghi-paris/",
+          "museum_id": "3",
+          "museum_name": "Bảo tàng Phụ nữ Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 12,
+          "item_no": 2,
+          "name": "\"Chim sắt\" của Đội biệt động 159",
+          "description": "Kỷ vật gắn với sự hy sinh thầm lặng của những người lính biệt động thuộc Đội biệt động 159 trong kháng chiến chống Mỹ.",
+          "image_url": "https://baotangphunu.org.vn/wp-content/uploads/2023/08/z4582548851071_b83dfbd2b11232dc01c93956ed5c7a38-e1692585438406.jpg",
+          "source_url": "https://baotangphunu.org.vn/chim-sat-cua-doi-biet-dong-159/",
+          "museum_id": "3",
+          "museum_name": "Bảo tàng Phụ nữ Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 13,
+          "item_no": 3,
+          "name": "\"Đèn chai\" của sư thầy Đàm Duyên",
+          "description": "Đèn tự làm từ chai thủy tinh 0,65 lít của sư thầy Đàm Duyên (chùa Nam Ngạn, Thanh Hóa), buộc vào đầu đòn gánh để soi đường khi đi dân công gánh gạo phục vụ chiến dịch Điện Biên Phủ.",
+          "image_url": "https://baotangphunu.org.vn/wp-content/uploads/2020/01/object-1237-e1585736375366.jpg",
+          "source_url": "https://baotangphunu.org.vn/den-chai-cua-nu-su-thay-tham-gia-dan-cong-phuc-vu-chien-dich-dien-bien-phu/",
+          "museum_id": "3",
+          "museum_name": "Bảo tàng Phụ nữ Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 14,
+          "item_no": 4,
+          "name": "Kỷ vật trong tù của bà Trịnh Thu Nga",
+          "description": "Hiện vật thêu của bà Trịnh Thu Nga, nữ tù chính trị được giải phóng năm 1975.",
+          "image_url": "https://baotangphunu.org.vn/wp-content/uploads/2024/04/hien-vat-theu.jpg",
+          "source_url": "https://baotangphunu.org.vn/ky-vat-trong-tu/",
+          "museum_id": "3",
+          "museum_name": "Bảo tàng Phụ nữ Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 15,
+          "item_no": 5,
+          "name": "Chiếc cặp ba lá của liệt sĩ Lê Thị Ngọc Tiến",
+          "description": "Kỷ vật của nữ liệt sĩ Lê Thị Ngọc Tiến (sinh 1952, Chợ Gạo, Tiền Giang), chiến sĩ quân y hy sinh khi vừa tròn 20 tuổi.",
+          "image_url": "https://baotangphunu.org.vn/wp-content/uploads/2020/01/ltnt-1.jpg",
+          "source_url": "https://baotangphunu.org.vn/ky-niem-ngay-thuong-binh-liet-si-chiec-cap-ba-la-cua-nu-liet-si-le-thi-ngoc-tien/",
+          "museum_id": "3",
+          "museum_name": "Bảo tàng Phụ nữ Việt Nam",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 61,
+          "item_no": 1,
+          "name": "Bộ xương tê giác một sừng",
+          "description": "Bộ xương tê giác một sừng (tê giác Java), được bảo tàng giới thiệu là bộ xương hoàn chỉnh nhất ở Việt Nam. Loài này đã tuyệt chủng ở Việt Nam sau khi cá thể cuối cùng ở Vườn quốc gia Cát Tiên bị giết năm 2010.",
+          "image_url": "https://vnfm.vn/pic/Customer/jj_8976_HasThumb.jpg",
+          "source_url": "https://www.vnfm.vn/phong-trung-bay-tieu-ban-dong-vat.html",
+          "museum_id": "15",
+          "museum_name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 62,
+          "item_no": 2,
+          "name": "Bộ xương voi Yok Đôn",
+          "description": "Hai bộ xương voi châu Á được bảo tàng thu thập và chế tác năm 2011 từ Vườn quốc gia Yok Đôn (Đắk Lắk).",
+          "image_url": "https://vnfm.vn/pic/Customer/DSC_17766_3707_HasThumb.jpg",
+          "source_url": "https://www.vnfm.vn/phong-trung-bay-tieu-ban-dong-vat.html",
+          "museum_id": "15",
+          "museum_name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 63,
+          "item_no": 3,
+          "name": "Tiêu bản các loài chim",
+          "description": "Khu trưng bày tiêu bản các loài chim rừng Việt Nam, trong đó có nhiều loài quý hiếm có tên trong Sách Đỏ.",
+          "image_url": "https://vnfm.vn/pic/Customer/DSC_15655_5777_HasThumb.jpg",
+          "source_url": "https://www.vnfm.vn/phong-trung-bay-tieu-ban-dong-vat.html",
+          "museum_id": "15",
+          "museum_name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 64,
+          "item_no": 4,
+          "name": "Tiêu bản bò sát và lưỡng cư",
+          "description": "Khu trưng bày tiêu bản các loài bò sát (rắn, rùa, kỳ đà…) và lưỡng cư của rừng Việt Nam.",
+          "image_url": "https://vnfm.vn/pic/Customer/images/DSC_1553.jpg",
+          "source_url": "https://www.vnfm.vn/phong-trung-bay-tieu-ban-dong-vat.html",
+          "museum_id": "15",
+          "museum_name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 65,
+          "item_no": 5,
+          "name": "Bộ sưu tập tiêu bản côn trùng",
+          "description": "Hơn 15.000 mẫu côn trùng thuộc 10 bộ, 40 họ, 700 loài, bảo quản khô và ngâm; nổi bật là các loài cánh cứng quý hiếm trong Sách Đỏ và bướm phượng Hê-len, bướm phượng Pa-ri, bướm Kalina.",
+          "image_url": "https://vnfm.vn/pic/Customer/1577_1750_HasThumb.jpg",
+          "source_url": "https://vnfm.vn/phong-trung-bay-mau-tieu-ban-con-trung.html",
+          "museum_id": "15",
+          "museum_name": "Bảo tàng Tài nguyên rừng Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 66,
+          "item_no": 1,
+          "name": "Tiêu bản cá mặt trăng đuôi nhọn",
+          "description": "Tiêu bản cá mặt trăng đuôi nhọn, một trong những mẫu vật sinh vật biển cỡ lớn thu hút khách tham quan.",
+          "image_url": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOVwzLVXS3vY0LZwSF2A6_ab/13_XNQL.jpg.avif",
+          "source_url": "https://tienphong.vn/ben-trong-bao-tang-thien-nhien-dau-tien-tai-viet-nam-post853818.tpo",
+          "museum_id": "16",
+          "museum_name": "Bảo tàng Thiên nhiên Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 67,
+          "item_no": 2,
+          "name": "Hóa thạch khủng long",
+          "description": "Mô hình khủng long kích thước lớn, một trong những điểm được khách tham quan nhỏ tuổi yêu thích; bảo tàng trưng bày lịch sử sự sống 3,6 tỷ năm qua các mẫu hóa thạch tiêu biểu.",
+          "image_url": "https://cdn.vntrip.vn/cam-nang/wp-content/uploads/2018/08/bao-tang-thien-nhien-viet-nam.jpg",
+          "source_url": "https://www.vntrip.vn/cam-nang/bao-tang-thien-nhien-viet-nam-80499",
+          "museum_id": "16",
+          "museum_name": "Bảo tàng Thiên nhiên Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 68,
+          "item_no": 3,
+          "name": "Mẫu vật Chim Thủy tổ",
+          "description": "Mẫu hóa thạch chim Thủy tổ (Archaeopteryx), loài chim cổ nhất được biết đến, niên đại khoảng 154–135 triệu năm, hóa thạch gốc tìm thấy ở Đức.",
+          "image_url": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOWz2y3lo2NuIP_d622jTcZD/5_BOIB.jpg.avif",
+          "source_url": "https://tienphong.vn/ben-trong-bao-tang-thien-nhien-dau-tien-tai-viet-nam-post853818.tpo",
+          "museum_id": "16",
+          "museum_name": "Bảo tàng Thiên nhiên Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 69,
+          "item_no": 4,
+          "name": "Mẫu vật Gấu Đông Dương",
+          "description": "Mẫu vật gấu Đông Dương trong khu trưng bày động vật có xương sống, được trẻ em đặc biệt yêu thích.",
+          "image_url": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOX4GdCH9wn1nu_miV9XZDtM/9_NYQY.jpg.avif",
+          "source_url": "https://tienphong.vn/ben-trong-bao-tang-thien-nhien-dau-tien-tai-viet-nam-post853818.tpo",
+          "museum_id": "16",
+          "museum_name": "Bảo tàng Thiên nhiên Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 70,
+          "item_no": 5,
+          "name": "Mẫu vật Hổ Đông Dương",
+          "description": "Bộ xương hổ Đông Dương, có nguồn gốc từ Vườn thú Hà Nội.",
+          "image_url": "https://cdn.tienphong.vn/images/gUtVM8hm3DVAAYoSYQPpNRNgivxt72ZMR13BXW6lIOXvsFvRBxMpr36OrNkB_TAo/10_RSVT.jpg.avif",
+          "source_url": "https://tienphong.vn/ben-trong-bao-tang-thien-nhien-dau-tien-tai-viet-nam-post853818.tpo",
+          "museum_id": "16",
+          "museum_name": "Bảo tàng Thiên nhiên Việt Nam",
+          "museum_type": "Tự nhiên"
+        },
+        {
+          "id": 71,
+          "item_no": 1,
+          "name": "Bàn làm việc của nhà thơ Tố Hữu",
+          "description": "Chiếc bàn làm việc nhà thơ dùng lúc sinh thời.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650806918831486edb4047668e3b2824c828feeecdd_oncx.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/bao-tang-to-huu-noi-ke-chuyen-lich-su-bang-tho-171360.html",
+          "museum_id": "17",
+          "museum_name": "Bảo tàng Tố Hữu",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 72,
+          "item_no": 2,
+          "name": "Tủ sách",
+          "description": "Tủ sách của nhà thơ Tố Hữu, trưng bày cùng bộ trang phục giản dị ông dùng lúc sinh thời.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650806362241c8c4417e75bc2dc31bbd906b0f198ba_javf.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/bao-tang-to-huu-noi-ke-chuyen-lich-su-bang-tho-171360.html",
+          "museum_id": "17",
+          "museum_name": "Bảo tàng Tố Hữu",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 73,
+          "item_no": 3,
+          "name": "Bộ trang phục giản dị",
+          "description": "Bộ trang phục giản dị nhà thơ Tố Hữu dùng lúc sinh thời, trưng bày cạnh tủ sách của ông.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650806362241c8c4417e75bc2dc31bbd906b0f198ba_javf.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/bao-tang-to-huu-noi-ke-chuyen-lich-su-bang-tho-171360.html",
+          "museum_id": "17",
+          "museum_name": "Bảo tàng Tố Hữu",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 74,
+          "item_no": 4,
+          "name": "Bàn tròn uống trà, làm thơ",
+          "description": "Bàn tròn trong không gian tái hiện ngôi nhà 76 Phan Đình Phùng, nơi gia đình nhà thơ sống từ 1960 đến 2002.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/z70650805826421faf6cb9d2c702a68a7957af6f3c0908_rnfb.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/bao-tang-to-huu-noi-ke-chuyen-lich-su-bang-tho-171360.html",
+          "museum_id": "17",
+          "museum_name": "Bảo tàng Tố Hữu",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 75,
+          "item_no": 5,
+          "name": "Bản thảo dịch thơ cuối cùng",
+          "description": "Bản thảo viết tay công trình dịch thơ cuối cùng của Tố Hữu.",
+          "image_url": "https://media.baovanhoa.vn/zoom/1000/uploaded/hahonggam/2025_09_30/img-3166_rkur.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/bao-tang-to-huu-noi-ke-chuyen-lich-su-bang-tho-171360.html",
+          "museum_id": "17",
+          "museum_name": "Bảo tàng Tố Hữu",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 26,
+          "item_no": 1,
+          "name": "Mô hình Xóm Chòi",
+          "description": "Mô hình Xóm Chòi – căn cứ văn nghệ kháng chiến những năm 1949–1954.",
+          "image_url": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/z7991210563973_c4a4a4dee4c48a2e49d145fff6eb97b3-scaled.jpg",
+          "source_url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/mo-hinh-xom-choi-can-cu-van-nghe-khang-chien-nhung-nam-1949-1954/",
+          "museum_id": "7",
+          "museum_name": "Bảo tàng Văn học Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 27,
+          "item_no": 2,
+          "name": "Bản thảo viết tay \"Chuyện nhà Chử\" – Tô Hoài",
+          "description": "Bản thảo viết tay tác phẩm \"Chuyện nhà Chử\" của nhà văn Tô Hoài.",
+          "image_url": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/z7991207322254_af54ea4a05f6e85c44164a41f8c19dd9.jpg",
+          "source_url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/ban-thao-viet-tay-chuyen-nha-chu-cua-nha-van-to-hoai/",
+          "museum_id": "7",
+          "museum_name": "Bảo tàng Văn học Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 28,
+          "item_no": 3,
+          "name": "\"Sổ tay văn học\" – Chu Lai",
+          "description": "Cuốn \"Sổ tay văn học\" của nhà văn Chu Lai.",
+          "image_url": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/1787624821015_2927812148776861088_2927812148776861088_817cecb36cc969833061a3e4bfaf021b-e1790846792318.jpg",
+          "source_url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/cuon-so-tay-van-hoc-cua-nha-van-chu-lai/",
+          "museum_id": "7",
+          "museum_name": "Bảo tàng Văn học Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 29,
+          "item_no": 4,
+          "name": "Bản thảo viết tay \"Chim én bay\" – Nguyễn Trí Huân",
+          "description": "Bản thảo viết tay tiểu thuyết \"Chim én bay\" của nhà văn Nguyễn Trí Huân.",
+          "image_url": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/IMG_2828-scaled-e1790846406707.jpg",
+          "source_url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/ban-thao-viet-tay-tieu-thuyet-chim-en-bay-cua-nha-van-nguyen-tri-huan/",
+          "museum_id": "7",
+          "museum_name": "Bảo tàng Văn học Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 30,
+          "item_no": 5,
+          "name": "Bản thảo đánh máy \"Đường giáp mặt trận\" – Nguyễn Khắc Phê",
+          "description": "Bản thảo đánh máy tiểu thuyết \"Đường giáp mặt trận\" của nhà văn Nguyễn Khắc Phê.",
+          "image_url": "https://baotangvanhoc.vn/wp-content/uploads/2026/10/1789618830302_2927812148776861088_2927812148776861088_22e05cf8d6dd9dc6bd2bb5d81168d727.jpg",
+          "source_url": "https://baotangvanhoc.vn/hien-vat-hinh-anh/hien-vat-len-tieng/ban-thao-danh-may-tieu-thuyet-duong-giap-mat-tran-cua-nha-van-nguyen-khac-phe/",
+          "museum_id": "7",
+          "museum_name": "Bảo tàng Văn học Việt Nam",
+          "museum_type": "Văn nghệ"
+        },
+        {
+          "id": 36,
+          "item_no": 1,
+          "name": "Máy chém",
+          "description": "Máy chém thực dân Pháp dùng để hành hình tù nhân chính trị: gồm bàn hành hình, khung và lưỡi dao rơi; tù nhân bị đặt nằm sấp, đầu đưa vào lỗ tròn. Minh chứng cho tội ác của chế độ nhà tù thực dân.",
+          "image_url": "https://static.vinwonders.com/production/nha-tu-hoa-lo-4.jpg",
+          "source_url": "https://vinwonders.com/vi/wonderpedia/news/nha-tu-hoa-lo-ha-noi/",
+          "museum_id": "9",
+          "museum_name": "Nhà tù Hỏa Lò",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 37,
+          "item_no": 2,
+          "name": "Ngục tối (Cachot)",
+          "description": "Buồng giam tối, chật hẹp dùng để trừng phạt tù nhân vi phạm nội quy; tù bị cùm chân ban đêm, phải ăn uống, vệ sinh tại chỗ. Đồng chí Trường Chinh từng bị giam ở đây năm 1932.",
+          "image_url": "https://cdn.xanhsm.com/2024/11/eef9c0f7-nha-tu-hoa-lo-8.jpg",
+          "source_url": "https://www.greensm.com/vn-vi/news/nha-tu-hoa-lo",
+          "museum_id": "9",
+          "museum_name": "Nhà tù Hỏa Lò",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 38,
+          "item_no": 3,
+          "name": "Quần áo và dụng cụ ăn uống của tù nhân",
+          "description": "Quần áo vải thô trắng in chữ \"MC\" (Maison Centrale) và dụng cụ ăn uống của tù nhân: thức ăn đựng trong máng gỗ, chậu tôn \"lập là\"; tù nhân tự làm đũa từ cành bàng hoặc gáo dừa.",
+          "image_url": "https://static.vinwonders.com/production/nha-tu-hoa-lo-6.jpg",
+          "source_url": "https://vinwonders.com/vi/wonderpedia/news/nha-tu-hoa-lo-ha-noi/",
+          "museum_id": "9",
+          "museum_name": "Nhà tù Hỏa Lò",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 39,
+          "item_no": 4,
+          "name": "Phòng giam tập thể",
+          "description": "Phòng giam chật hẹp, tối và ẩm thấp, chỉ có bệ nằm và thùng vệ sinh, nơi giam giữ nhiều chiến sĩ cách mạng thời Pháp thuộc.",
+          "image_url": "https://cdn.xanhsm.com/2024/11/87501f8a-nha-tu-hoa-lo-7.jpg",
+          "source_url": "https://www.greensm.com/vn-vi/news/nha-tu-hoa-lo",
+          "museum_id": "9",
+          "museum_name": "Nhà tù Hỏa Lò",
+          "museum_type": "Lịch sử"
+        },
+        {
+          "id": 40,
+          "item_no": 5,
+          "name": "Chiếc kẻng làm từ vỏ bom",
+          "description": "Chiếc kẻng làm từ vỏ bom Mỹ, trưng bày trong chuyên đề \"Khoảng lặng\" của Ban Quản lý Di tích Nhà tù Hỏa Lò, gợi lại đời sống thời chiến cùng mô hình hầm trú ẩn, hố cá nhân.",
+          "image_url": "https://media.baovanhoa.vn/zoom/600_400/Portals/0/EasyGalleryImages/1/58088/IMG_20221.jpg",
+          "source_url": "https://baovanhoa.vn/nghe-thuat/trung-bay-chuyen-de-khoang-lang-25849.html",
+          "museum_id": "9",
+          "museum_name": "Nhà tù Hỏa Lò",
+          "museum_type": "Lịch sử"
+        }
+      ]
+    }
+  }
+}

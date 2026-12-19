@@ -1,0 +1,16 @@
+<%- include('partials/shell-open') %>
+<div class="page-title"><div><h1>Quản lý hiện vật</h1><p>Mô tả, hình ảnh, nguồn tư liệu và bảo tàng lưu giữ của từng hiện vật.</p></div>
+  <div class="actions"><button class="b" type="button" id="export"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>Xuất danh sách</button><a class="b pri" href="/admin/hien-vat/them">+ Thêm hiện vật</a></div></div>
+<div class="panel filters two">
+  <div class="f"><label for="q">Tìm hiện vật</label><input id="q" type="search" placeholder="Tên hoặc mô tả hiện vật" autocomplete="off"></div>
+  <div class="f"><label for="museum">Bảo tàng</label><select id="museum"><option value="">Tất cả bảo tàng</option></select></div>
+</div>
+<section class="panel">
+  <div class="list-head"><h2>Danh sách hiện vật</h2><span id="shown">Đang tải…</span></div>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Hiện vật</th><th>Bảo tàng</th><th>Loại hình</th><th>Nguồn</th><th>Thao tác</th></tr></thead>
+    <tbody id="rows"></tbody></table></div>
+  <div class="pager" id="pager"></div>
+</section>
+<script src="/js/admin/exhibits.js"></script>
+<%- include('partials/shell-close') %>

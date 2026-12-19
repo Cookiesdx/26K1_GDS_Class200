@@ -1,0 +1,44 @@
+<%- include('partials/shell-open') %>
+<div class="page-title"><div><h1><%= id ? 'Sửa hiện vật' : 'Thêm hiện vật' %></h1><p>Nhập mô tả, hình ảnh, nguồn tư liệu và bảo tàng lưu giữ.</p></div>
+  <a href="/admin/hien-vat">‹ Quay lại danh sách</a></div>
+<form id="form" novalidate>
+<div class="form-grid" id="form-root" data-id="<%= id || '' %>" data-preset="<%= presetMuseum %>">
+  <div>
+    <div class="err" id="err" role="alert" hidden></div>
+    <section class="panel sec">
+      <div class="sec-h"><i>01</i><div><h2>Thông tin hiện vật</h2><p>Tên, nơi lưu giữ và mô tả.</p></div></div>
+      <div class="stack">
+        <div class="cols">
+          <div class="f"><label for="f-name">Tên hiện vật <span class="req">*</span></label><input id="f-name" type="text" maxlength="255" placeholder="Ví dụ: Trống đồng Ngọc Lũ" required></div>
+          <div class="f"><label for="f-museum_id">Bảo tàng lưu giữ <span class="req">*</span></label><select id="f-museum_id" required><option value="">Chọn bảo tàng</option></select></div>
+        </div>
+        <div class="f"><label for="f-description">Mô tả hiện vật</label><textarea id="f-description" rows="5" placeholder="Niên đại, chất liệu, kích thước, ý nghĩa lịch sử…"></textarea></div>
+        <div class="f" style="max-width:240px"><label for="f-item_no">Số thứ tự trong bảo tàng</label><input id="f-item_no" type="text" inputmode="numeric" placeholder="Tự động"><p class="hint">Để trống để xếp xuống cuối danh sách.</p></div>
+      </div>
+    </section>
+    <section class="panel sec">
+      <div class="sec-h"><i>02</i><div><h2>Nguồn tư liệu</h2><p>Đường dẫn bài viết hoặc trang gốc dùng để đối chiếu thông tin.</p></div></div>
+      <div class="f"><label for="f-source_url">Nguồn thông tin (URL)</label><input id="f-source_url" type="url" placeholder="https://…"></div>
+    </section>
+    <section class="panel sec">
+      <div class="sec-h"><i>03</i><div><h2>Hình ảnh</h2><p>Ảnh chụp chính diện, nền trơn hiển thị đẹp nhất. JPG, PNG hoặc WebP tối đa 6 MB.</p></div></div>
+      <div class="stack">
+        <div class="upload" id="drop" role="button" tabindex="0" aria-label="Chọn hoặc kéo thả ảnh">
+          <svg width="26" height="26" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:var(--brand)"><path d="M10 14V4m0 0L6 8m4-4 4 4M4 16h12"/></svg>
+          <b id="drop-t">Kéo thả ảnh vào đây</b><span>hoặc <u>chọn tệp</u> · JPG, PNG, WebP</span>
+          <input id="file" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+        </div>
+        <div class="f"><label for="f-image_url">Hoặc dùng đường dẫn ảnh (URL)</label><input id="f-image_url" type="text" placeholder="https://…/hien-vat.jpg"></div>
+      </div>
+    </section>
+    <div class="panel formbar"><span>Trường có dấu <b class="req">*</b> là bắt buộc.</span><div><button class="b ghost" type="button" id="cancel">Hủy</button><button class="b pri" type="submit" id="save">Lưu hiện vật</button></div></div>
+  </div>
+  <aside class="aside">
+    <div class="panel"><div class="pv-img" id="pv-img">Ảnh hiện vật</div>
+      <div class="pv"><div class="pv-top"><span>Tóm tắt hồ sơ</span></div><h3 id="pv-name">Tên hiện vật sẽ hiển thị tại đây</h3>
+        <div class="kv"><span>Bảo tàng</span><b id="pv-museum">—</b></div><div class="kv"><span>Số thứ tự</span><b id="pv-no">Tự động</b></div><div class="kv"><span>Nguồn</span><b id="pv-src">—</b></div></div></div>
+  </aside>
+</div>
+</form>
+<script src="/js/admin/exhibit-form.js"></script>
+<%- include('partials/shell-close') %>

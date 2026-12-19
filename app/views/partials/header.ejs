@@ -1,0 +1,16 @@
+<header class="site-header">
+  <div class="wrap header-in">
+    <a class="brand" href="/" aria-label="Dấu ấn Hà Nội – trang chủ">
+      <span class="brand-mark"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2 3 6.5V9h18V6.5zM5 11v7h2.5v-7zm5.75 0v7h2.5v-7zM16.5 11v7H19v-7zM3 20v2h18v-2z"/></svg></span>
+      <span class="brand-name">Dấu ấn Hà Nội</span>
+    </a>
+    <nav class="nav" aria-label="Chính">
+      <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Trang chủ</a>
+      <a href="/bao-tang" class="<%= page === 'museums' ? 'active' : '' %>">Bảo tàng</a>
+      <a href="/hien-vat" class="<%= page === 'exhibits' ? 'active' : '' %>">Hiện vật</a>
+    </nav>
+    <% if (typeof admin !== 'undefined' && admin) { %><a class="btn btn-sm" href="/admin" title="Đang đăng nhập: <%= admin.email %>">Quản trị</a><% } else { %><a class="admin-link" href="/admin/login">Đăng nhập quản trị</a><% } %>
+    <a class="btn btn-primary btn-sm header-cta" href="/bao-tang">Khám phá <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14 14 6M7 6h7v7"/></svg></a>
+  </div>
+</header>
+<main id="main">

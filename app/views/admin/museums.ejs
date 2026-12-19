@@ -1,0 +1,17 @@
+<%- include('partials/shell-open') %>
+<div class="page-title"><div><h1>Quản lý bảo tàng</h1><p>Hồ sơ, địa chỉ và thông tin tham quan của các bảo tàng trên địa bàn Hà Nội.</p></div>
+  <div class="actions"><button class="b" type="button" id="export"><svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3v10m0 0-4-4m4 4 4-4M4 16h12"/></svg>Xuất danh sách</button><a class="b pri" href="/admin/bao-tang/them">+ Thêm bảo tàng</a></div></div>
+<div class="panel filters two">
+  <div class="f"><label for="q">Tìm bảo tàng</label><input id="q" type="search" placeholder="Tên bảo tàng hoặc địa chỉ" autocomplete="off"></div>
+  <div class="f"><label for="type">Loại hình</label><select id="type"><option value="all">Tất cả loại hình</option><% TYPES.forEach(t => { %><option><%= t %></option><% }) %></select></div>
+</div>
+<section class="panel">
+  <div class="list-head"><h2>Danh sách bảo tàng</h2><span id="shown">Đang tải…</span></div>
+  <div class="tbl-wrap"><table class="tbl">
+    <thead><tr><th>Bảo tàng</th><th>Loại hình</th><th>Địa chỉ</th><th>Giờ mở cửa</th><th>Hiện vật</th><th>Thao tác</th></tr></thead>
+    <tbody id="rows"></tbody></table></div>
+  <div class="pager" id="pager"></div>
+</section>
+<p class="foot-note">Xóa bảo tàng sẽ xóa luôn các hiện vật thuộc bảo tàng đó.</p>
+<script src="/js/admin/museums.js"></script>
+<%- include('partials/shell-close') %>

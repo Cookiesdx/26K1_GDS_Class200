@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title><%= title %> · Dấu ấn Hà Nội</title>
+  <link rel="stylesheet" href="/vendor/fontsource/be-vietnam-pro/400.css">
+  <link rel="stylesheet" href="/vendor/fontsource/be-vietnam-pro/500.css">
+  <link rel="stylesheet" href="/vendor/fontsource/be-vietnam-pro/600.css">
+  <link rel="stylesheet" href="/vendor/fontsource/be-vietnam-pro/700.css">
+  <link rel="stylesheet" href="/vendor/fontsource/noto-serif/600.css">
+  <link rel="stylesheet" href="/vendor/fontsource/noto-serif/700.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="adm adm-login">
+  <main class="panel login">
+    <a class="logo" href="/"><span class="logo-mark">HN</span><span><b>Dấu ấn Hà Nội</b><small>Quản trị nội dung</small></span></a>
+    <h1>Đăng nhập quản trị</h1>
+    <p>Chỉ quản trị viên mới được thêm, sửa hoặc xóa bảo tàng và hiện vật.</p>
+    <form id="form" class="stack" novalidate>
+      <div class="err" id="err" role="alert" hidden></div>
+      <div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="username" required autofocus placeholder="admin@example.com"></div>
+      <div class="f"><label for="password">Mật khẩu</label><input id="password" type="password" autocomplete="current-password" required></div>
+      <button class="b pri" id="go" type="submit">Đăng nhập</button>
+    </form>
+    <a class="back" href="/">← Về trang công khai</a>
+  </main>
+  <script src="/js/admin/login.js"></script>
+</body></html>

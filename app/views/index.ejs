@@ -1,0 +1,121 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow"><svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 18s6-5.2 6-10a6 6 0 1 0-12 0c0 4.8 6 10 6 10z"/><circle cx="10" cy="8" r="2"/></svg> Kết nối không gian văn hoá</div>
+    <h1 class="h1">Chạm vào lịch sử, bắt đầu từ nơi gần bạn.</h1>
+    <p class="lead">Tìm bảo tàng ở Hà Nội theo chủ đề, xem thông tin tham quan và khám phá những câu chuyện sau mỗi hiện vật.</p>
+    <div class="hero-actions">
+      <a class="btn btn-primary" href="#tim-bao-tang">Mở bản đồ <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M5 11l5 5 5-5"/></svg></a>
+      <a class="btn" href="/hien-vat">Xem hiện vật <svg viewBox="0 0 20 20" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a>
+    </div>
+    <p class="hero-note"><svg viewBox="0 0 20 20" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" style="flex:none;margin-top:3px"><circle cx="10" cy="10" r="8"/><path d="M10 6v5M10 13.5v.5" stroke-linecap="round"/></svg>
+      <span><%= stats.museums %> bảo tàng và <%= stats.exhibits %> hiện vật được lưu trong cơ sở dữ liệu không gian. Giờ mở cửa, giá vé có thể thay đổi, hãy kiểm tra website bảo tàng trước khi đi.</span></p>
+  </div>
+  <figure class="hero-img" style="margin:0">
+    <div id="hero-media"></div>
+    <figcaption><strong>Một thành phố. Nhiều lớp ký ức.</strong><% if (hero) { %><span><%= hero.name %> · <%= hero.museum_name %></span><% } %></figcaption>
+  </figure>
+</section>
+
+<section class="wrap section" id="tim-bao-tang">
+  <div class="finder-head">
+    <div>
+      <div class="eyebrow">Khám phá theo vị trí</div>
+      <h2 class="h2">Tìm bảo tàng phù hợp</h2>
+      <p class="muted" style="margin:0">Chọn một công cụ không gian, đặt điểm xuất phát rồi xem PostGIS trả lời.</p>
+    </div>
+    <div class="seg" role="group" aria-label="Kiểu hiển thị">
+      <button type="button" id="v-map" aria-pressed="true">Bản đồ</button>
+      <button type="button" id="v-list" aria-pressed="false">Danh sách</button>
+    </div>
+  </div>
+
+  <div class="search" id="search-box">
+    <svg class="ico" viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="9" r="6"/><path d="m14 14 4 4"/></svg>
+    <input id="q" type="search" placeholder="Tìm theo tên hoặc địa chỉ, ví dụ: Hỏa Lò, Tràng Tiền…" aria-label="Tìm bảo tàng" autocomplete="off">
+    <button class="clear" id="q-clear" type="button" aria-label="Xoá từ khoá">×</button>
+  </div>
+  <div class="chips finder-chips" id="type-chips" role="group" aria-label="Lọc theo loại hình">
+    <button class="chip" type="button" data-type="all" aria-pressed="true">Tất cả</button>
+    <% types.forEach(t => { %><button class="chip" type="button" data-type="<%= t %>" aria-pressed="false"><%= t %></button><% }) %>
+  </div>
+
+  <div class="tools" aria-label="Công cụ không gian PostGIS">
+    <div class="tool-tabs" role="tablist">
+      <button role="tab" type="button" data-tool="radius" aria-selected="true">Trong bán kính</button>
+      <button role="tab" type="button" data-tool="nearest" aria-selected="false">Gần nhất</button>
+      <button role="tab" type="button" data-tool="polygon" aria-selected="false">Vẽ vùng</button>
+      <button role="tab" type="button" data-tool="measure" aria-selected="false">Đo khoảng cách</button>
+      <button role="tab" type="button" data-tool="cluster" aria-selected="false">Phân cụm</button>
+    </div>
+    <div class="tool-ctrl" id="tool-ctrl"></div>
+  </div>
+
+  <div class="finder">
+    <div class="map-box" id="map-box">
+      <div id="map" aria-label="Bản đồ các bảo tàng ở Hà Nội"></div>
+      <div class="map-btn">
+        <button type="button" id="btn-gps">Vị trí của tôi</button>
+        <button type="button" id="btn-fit">Xem tất cả</button>
+      </div>
+      <div class="map-badge" id="map-badge">Bấm lên bản đồ để đặt điểm xuất phát</div>
+      <div class="list-view" id="list-view"></div>
+    </div>
+    <aside class="card panel" id="detail" aria-live="polite">
+      <div class="empty">Chọn một bảo tàng trên bản đồ để xem thông tin.</div>
+    </aside>
+  </div>
+
+  <div class="results">
+    <div class="card nearest" id="nearest-strip" hidden></div>
+    <div class="card res-list" id="res-list" hidden></div>
+    <details class="card sqlbox" id="sql-box" hidden><summary>Xem câu lệnh PostGIS vừa chạy</summary><pre class="sql" id="sql-text"></pre></details>
+  </div>
+</section>
+
+<% if (feat) { %>
+<section class="wrap section">
+  <div class="feature">
+    <a class="feature-img" href="/hien-vat" aria-label="Xem hiện vật <%= feat.name %>">
+      <img src="<%= feat.image_url %>" alt="<%= feat.name %>" referrerpolicy="no-referrer" loading="lazy" data-img>
+      <span class="cap">Hiện vật nổi bật hôm nay</span>
+    </a>
+    <div>
+      <div class="eyebrow">Câu chuyện hiện vật</div>
+      <h2 class="h2">Một hiện vật, mở ra nhiều ký ức.</h2>
+      <p class="muted"><%= feat.description && feat.description.length > 230 ? feat.description.slice(0, 227) + '…' : feat.description %></p>
+      <div class="card">
+        <span class="ico-box"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M12 2 3 6.5V9h18V6.5zM5 11v7h2.5v-7zm5.75 0v7h2.5v-7zM16.5 11v7H19v-7zM3 20v2h18v-2z"/></svg></span>
+        <div><b><%= feat.museum_name %></b><br><span class="muted" style="font-size:13px"><%= feat.name %></span></div>
+      </div>
+      <a class="link-arrow" href="/bao-tang/<%= feat.museum_id %>">Tìm hiểu nơi lưu giữ →</a>
+    </div>
+  </div>
+</section>
+<% } %>
+
+<section class="wrap section">
+  <div class="data-band">
+    <div>
+      <div class="eyebrow">Số liệu bản đồ · PostGIS</div>
+      <h2 class="h2">Kết nối thông tin bảo tàng với vị trí trên bản đồ</h2>
+      <p class="muted" style="max-width:62ch;margin:0">Mỗi bảo tàng là một điểm <code>geometry(Point, 4326)</code>. Khoảng cách tính bằng <code>geography</code> (mét), tìm gần nhất dùng chỉ mục GiST, phân cụm bằng <code>ST_ClusterDBSCAN</code>.</p>
+    </div>
+  </div>
+  <div class="stats" id="stats"></div>
+</section>
+
+<script>window.HN_ORIGIN = <%- JSON.stringify(origin) %>;</script>
+<script>
+  // Ảnh hero: nếu không tải được thì để khối màu
+  (function(){
+    var box=document.getElementById('hero-media'); box.style.cssText='position:absolute;inset:0';
+    <% if (hero) { %>box.innerHTML=HN.img(<%- JSON.stringify(hero.image_url) %>, <%- JSON.stringify(hero.name) %>);
+    box.querySelector('img') && (box.querySelector('img').style.cssText='width:100%;height:100%;object-fit:cover');<% } else { %>box.innerHTML=HN.img(null);<% } %>
+  })();
+</script>
+<script src="/js/map-home.js"></script>
+<%- include('partials/footer') %>
+</body></html>

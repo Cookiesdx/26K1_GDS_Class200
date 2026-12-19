@@ -1,0 +1,88 @@
+<%- include('partials/head') %>
+<%- include('partials/header') %>
+<section class="wrap page-head">
+  <nav class="crumbs" aria-label="Đường dẫn"><a href="/">Trang chủ</a> <span>›</span> <a href="/bao-tang">Bảo tàng</a> <span>›</span> <span><%= museum.name %></span></nav>
+</section>
+<section class="wrap m-hero">
+  <div>
+    <span class="tag"><%= museum.type %></span>
+    <h1 class="h1" style="font-size:clamp(28px,4vw,40px)"><%= museum.name %></h1>
+    <p class="lead"><%= museum.note || museum.summary %></p>
+    <p class="muted" style="font-size:13.5px"><%= museum.address %></p>
+    <div class="hero-actions" style="margin-top:14px">
+      <button class="btn" type="button" id="btn-save">Lưu điểm đến</button>
+      <a class="btn btn-primary" href="#chi-duong">Chỉ đường</a>
+      <% if (museum.website) { %><a class="btn" href="<%= museum.website %>" target="_blank" rel="noopener">Website bảo tàng</a><% } %>
+      <% if (typeof admin !== 'undefined' && admin) { %><a class="btn" href="/admin/bao-tang/<%= museum.id %>/sua">Chỉnh sửa (quản trị)</a><% } %>
+    </div>
+  </div>
+  <div class="img" id="m-img"><% if (museum.cover) { %><span class="cap">Ảnh minh hoạ: <%= exhibits[0] ? exhibits[0].name : museum.name %></span><% } %></div>
+</section>
+
+<section class="wrap section">
+  <h2 class="h2">Thông tin tham quan</h2>
+  <div class="card info">
+    <div><small>Giờ mở cửa</small>
+      <% if (museum.hours.length) { museum.hours.forEach(h => { %><b><%= h.session %>: <%= h.open %> – <%= h.close %></b><% }) } else { %><b>Chưa có dữ liệu</b><% } %>
+      <% if (museum.hours.length) { %><small><%= museum.hours[0].dayLabel %></small><% } %></div>
+    <div><small>Ngày nghỉ</small><b><%= museum.closedDays || 'Chưa có dữ liệu' %></b><span class="badge-open <%= museum.open.open ? 'open' : '' %>" style="margin-top:6px"><%= museum.open.text %></span></div>
+    <div><small>Giá vé</small>
+      <% if (museum.tickets.length) { museum.tickets.slice(0, 4).forEach(t => { %><b><%= t.type %>: <%= t.price %></b><% }) } else { %><b>Chưa có dữ liệu</b><% } %></div>
+    <div><small>Tuyến buýt</small><b><%= museum.buses.length ? museum.buses.join(', ') : 'Chưa có dữ liệu' %></b></div>
+    <div><small>Dịch vụ</small>
+      <% if (museum.services.length) { museum.services.slice(0, 4).forEach(s => { %><b><%= s.category %></b><% }) } else { %><b>Chưa có dữ liệu</b><% } %></div>
+  </div>
+  <p class="muted" style="font-size:12.5px;margin:8px 4px">Giờ mở cửa, giá vé và dịch vụ có thể thay đổi. Hãy kiểm tra website chính thức trước khi đến.</p>
+  <% if (museum.tickets.length > 4 || museum.services.length) { %>
+  <details class="card sqlbox"><summary>Xem đầy đủ giá vé và dịch vụ</summary>
+    <div style="padding:6px 18px 18px;display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))">
+      <div><b>Giá vé</b><% museum.tickets.forEach(t => { %><div class="muted" style="font-size:13.5px"><%= t.type %>: <b style="color:var(--ink)"><%= t.price %></b><%= t.note ? ' (' + t.note + ')' : '' %></div><% }) %></div>
+      <div><b>Dịch vụ</b><% museum.services.forEach(s => { %><div class="muted" style="font-size:13.5px"><b style="color:var(--ink)"><%= s.category %></b>: <%= s.name %><%= s.price ? ' · ' + s.price : '' %></div><% }) %></div>
+    </div>
+  </details>
+  <% } %>
+</section>
+
+<section class="wrap section" id="chi-duong">
+  <h2 class="h2">Chỉ đường đến bảo tàng</h2>
+  <div class="mode-row" role="group" aria-label="Kiểu đường">
+    <button class="chip" type="button" data-mode="road" aria-pressed="true">Đường đi (OSRM)</button>
+    <button class="chip" type="button" data-mode="line" aria-pressed="false">Đường chim bay (PostGIS)</button>
+    <button class="chip" type="button" id="btn-gps">Dùng vị trí của tôi</button>
+  </div>
+  <div class="route-wrap">
+    <div class="map-box"><div id="route-map" aria-label="Bản đồ chỉ đường"></div><div class="map-badge" id="route-badge">Kéo chấm xanh để đổi điểm xuất phát</div></div>
+    <aside class="card panel">
+      <div><b style="font-size:16px">Lộ trình tham khảo</b><div class="muted" id="route-sum" style="font-size:12.5px">Đang tính…</div></div>
+      <ol class="steps" id="steps"></ol>
+      <div class="note-box" id="route-note">Lộ trình mang tính tham khảo. Đường đi do dịch vụ OSRM công cộng tính, khoảng cách chim bay do PostGIS tính.</div>
+    </aside>
+  </div>
+</section>
+
+<section class="wrap section">
+  <h2 class="h2">Đang trưng bày</h2>
+  <% if (exhibits.length) { %>
+  <div class="ex-grid">
+    <% exhibits.forEach(e => { %>
+    <button class="card ecard" type="button" data-ex='<%- JSON.stringify(e).replace(/</g, "\\u003c").replace(/'/g, "&#39;") %>'>
+      <div class="img" data-src="<%= e.image_url %>" data-alt="<%= e.name %>"></div>
+      <div class="body"><h3><%= e.name %></h3><span class="meta"><%= e.description && e.description.length > 90 ? e.description.slice(0, 87) + '…' : e.description %></span></div>
+    </button>
+    <% }) %>
+  </div>
+  <% } else { %><p class="muted">Chưa có dữ liệu hiện vật cho bảo tàng này.</p><% } %>
+</section>
+
+<section class="wrap section">
+  <h2 class="h2">Bảo tàng lân cận</h2>
+  <p class="muted" style="margin:0 0 14px">Trong bán kính 3 km, tìm bằng <code>ST_DWithin</code>.</p>
+  <div class="grid" id="near-grid"></div>
+</section>
+
+<dialog id="ex-dialog"><button class="d-close" type="button" aria-label="Đóng">×</button><div class="d-img" id="d-img"></div><div class="d-body" id="d-body"></div></dialog>
+
+<script>window.MUSEUM = <%- JSON.stringify({ id: museum.id, name: museum.name, lat: museum.lat, lng: museum.lng, buses: museum.buses, cover: museum.cover }).replace(/</g, '\\u003c') %>;</script>
+<script src="/js/detail.js"></script>
+<%- include('partials/footer') %>
+</body></html>
